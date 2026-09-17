@@ -86,6 +86,15 @@ def escape_c_string(data: bytes) -> str:
         c = chr(b)
         if c == '"' or c == "\\":
             out.append("\\" + c)
+        elif c == "?":
+            # Escaping every '?' (valid as \? in a C/C++ string literal)
+            # guarantees no two adjacent '?' can ever form a trigraph
+            # sequence (e.g. "??!" -> '|', "??<" -> '{') -- random binary
+            # payload bytes landing in the printable range will otherwise
+            # occasionally spell one by pure chance, which most compilers
+            # warn about (-Wtrigraphs) even though trigraphs aren't
+            # enabled by default.
+            out.append("\\?")
         elif 32 <= b < 127:
             out.append(c)
         else:

@@ -74,6 +74,13 @@ class ConcatenatedAudioVocoder : public VocoderBase {
     return false;
   }
 
+  /// @return false -- see sayPhonemesWithParams()'s doc above. Lets a
+  /// caller with per-phoneme params ready (e.g. TinyTTSTools, driven by a
+  /// ProsodyModelBase) check this first and fall back to a single
+  /// shared-params sayPhoneme() call instead of getting back a hard
+  /// `false`/no-audio result for the whole utterance.
+  bool supportsPerPhonemeParams() const override { return false; }
+
   /**
    * @brief Set the fade-out duration
    * @param durationMs Fade-out duration in milliseconds

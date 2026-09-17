@@ -33,3 +33,9 @@ setup/neural-es/g2p_model.pt
 setup/neural-es/g2p_model.bin
 setup/dictionary-en/cmudict_dump.txt
 setup/dictionary-en/failures.txt
+setup/prosody-en/align_cache.jsonl
+setup/prosody-en/targets.jsonl
+setup/prosody-en/train.tsv
+setup/prosody-en/val.tsv
+setup/prosody-en/prosody_model.pt
+setup/prosody-en/prosody_model.bin

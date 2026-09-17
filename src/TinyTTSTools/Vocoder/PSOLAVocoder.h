@@ -185,6 +185,23 @@ class PSOLAVocoder : public VocoderBase {
     return ((float)(noiseSeed_ >> 16) / 32768.0f) - 1.0f;
   }
 
+  /// Whether `bare` (a stress-stripped ARPAbet symbol, e.g. "AA" or "F")
+  /// is naturally voiced -- same classification as FormantRules.h's
+  /// PF_VOICED flag, duplicated here (rather than pulling in
+  /// FormantRules.h, which bundles unrelated procedural-synthesis formant
+  /// data this class has no other use for) so the voicing blend below can
+  /// honor PhonemeSynthesisParams::voicing's documented restriction to
+  /// naturally-voiced phonemes.
+  static bool isNaturallyVoiced(const std::string& bare) {
+    static const char* kUnvoiced[] = {
+        "CH", "F", "HH", "K", "P", "S", "SH", "T", "TH",
+    };
+    for (const char* u : kUnvoiced) {
+      if (bare == u) return false;
+    }
+    return true;
+  }
+
   bool synthesizeOnePhoneme(const std::string& phoneme, ::Print& out,
                             const PhonemeSynthesisParams& params) {
     // Dictionaries are keyed by bare phoneme names (e.g. "AA", not "AA1") --
@@ -308,10 +325,25 @@ class PSOLAVocoder : public VocoderBase {
     // PSOLA-reconstructed signal with generated broadband noise scaled to
     // the same RMS, post-reconstruction -- see this class's own doc for
     // why this is an approximation (and why MOD_VOICED is a no-op here).
-    float composedVoicing = params.voicing * modEffect.voicingMul;
-    if (modEffect.voicingIsAbsolute) composedVoicing = modEffect.voicingAbsolute;
-    if (composedVoicing < 0.0f) composedVoicing = 0.0f;
-    if (composedVoicing > 1.0f) composedVoicing = 1.0f;
+    // Only applied to NATURALLY VOICED phonemes, per
+    // PhonemeSynthesisParams::voicing's own documented contract ("only
+    // affects phonemes that are naturally voiced... naturally unvoiced
+    // phonemes are unaffected") -- skipping this check let a naturally
+    // unvoiced consonant's own recorded noise character (e.g. "F"'s
+    // narrowband frication) get blended with unshaped broadband noise
+    // whenever something (e.g. a prosody model) requested a non-default
+    // voicing value for it, audibly shifting it toward a different
+    // fricative (confirmed: "F" rendered as "SH"-like in real listening
+    // tests). Nothing to devoice further or restore for an
+    // already-unvoiced recording anyway -- MOD_VOICED is already
+    // documented above as a no-op in that case.
+    float composedVoicing = 1.0f;
+    if (isNaturallyVoiced(bare)) {
+      composedVoicing = params.voicing * modEffect.voicingMul;
+      if (modEffect.voicingIsAbsolute) composedVoicing = modEffect.voicingAbsolute;
+      if (composedVoicing < 0.0f) composedVoicing = 0.0f;
+      if (composedVoicing > 1.0f) composedVoicing = 1.0f;
+    }
     if (composedVoicing < 0.999f) {
       double sumSq = 0.0;
       for (size_t i = 0; i < targetSamples; i++) {

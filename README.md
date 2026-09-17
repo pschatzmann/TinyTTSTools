@@ -74,6 +74,28 @@ The following classes use pre-recorded (compressed) audio in PROGMEM:
   - **Pros**: Genuinely shifts pitch and stretches/compresses duration (`PhonemeSynthesisParams::pitchHz`/`speed`), instead of only ever truncating pre-recorded audio
   - **Cons**: Higher CPU cost than plain playback; same dictionary size as `PhonemeVocoder`
 
+## Prosody Prediction
+
+`PhonemeSynthesisParams` (duration, pitch contour, voicing -- see
+`VocoderBase.h`) can be filled in per-phoneme by a
+[`ProsodyModelBase`](https://pschatzmann.github.io/TinyTTSTools/classProsodyModelBase.html)
+implementation instead of staying at its flat/default values. This is
+independent of, and works with, every vocoder above -- it only ever
+supplies prosody (never formants/audio data), so it changes how natural
+the timing/intonation sounds, not which vocoder is doing the synthesis.
+The shipped `ProsodyNeuralModel` predicts pitch contour for every
+phoneme, plus duration and voicing for vowels only -- duration as one of
+three discrete lengths (short/medium/long, where long is exactly the
+vocoder's own default, unscaled, rather than the model's raw continuous
+prediction); consonants keep the vocoder's own default duration/voicing
+untouched (applying either to consonants distorted their spectral
+identity badly enough in real listening tests to be worth avoiding
+entirely; see `ProsodyNeuralModel.h` for the specifics), all learned from
+real forced-aligned speech.
+
+- **[`ProsodyNeuralModel`](https://pschatzmann.github.io/TinyTTSTools/classProsodyNeuralModel.html)** - Dependency-free (no TensorFlow Lite) bidirectional-GRU model, trained offline on forced-aligned real speech (English weights shipped; see `setup/prosody-en/`), predicting pitch contour for every phoneme, plus (vowels only) duration and voicing
+- Opt-in via `TinyTTSTools::setProsodyModel()` -- omit it (the default) for the vocoder's own unchanged flat prosody; see `examples/ProsodyNeural`
+
 ## Audio Output
 
 Any subclass of [Print](https://pschatzmann.github.io/TinyTTSTools/classPrint.html) can be used to output the audio. We recommend that you use the output classes provided by the Arduino Audio Tools:
@@ -88,7 +110,7 @@ Alternatively you can also use the [TTSAudioOutputCallback](https://pschatzmann.
 
 - [Tutorial](docs/TUTORIAL.md) - Full walkthrough: choosing a vocoder and G2P model, tuning synthesis, audio output
 - [Building on Desktop](docs/BUILDING.md) - CMake build instructions, including how to build and run the test suite
-- [Setup Tools](docs/SETUP.md) - Regenerating the audio/dictionary data files (`setup/`), including the neural G2P training pipeline
+- [Setup Tools](docs/SETUP.md) - Regenerating the audio/dictionary data files (`setup/`), including the neural G2P and prosody training pipelines
 - [Adding a Language](docs/ADDING_A_LANGUAGE.md) - Step-by-step: what German/French/Spanish already have, and how to add another language (phonemes, dictionary, rule-based G2P, audio, neural)
 - [Loadable Data](data/README.md) - The same audio data as real `.wav` files, for `AudioDictionarySD`/`AudioEncodedDictionarySD` (SD card/LittleFS) instead of PROGMEM
 - [Phonemes](docs/PHONEMES.md) - The phoneme set (ARPAbet + international/IPA extension) and `PhonemeModifier` diacritic system used throughout the library
@@ -101,7 +123,7 @@ Alternatively you can also use the [TTSAudioOutputCallback](https://pschatzmann.
 - **Multiple synthesis methods** - Choose based on memory/quality requirements
 - **Compressed audio storage** - Codecs reduce memory footprint
 - **Extensible architecture** - Easy to add custom models and synthesizers
-- **Machine learning support** - Dependency-free neural G2P fallback (`G2PNeuralModel`)
+- **Machine learning support** - Dependency-free neural G2P fallback (`G2PNeuralModel`) and prosody predictor (`ProsodyNeuralModel`)
 - **Cross-platform** - Works on Arduino, ESP32, and other microcontrollers
 
 ## Examples
@@ -113,6 +135,7 @@ See the `examples/` directory for complete usage examples:
 - `AudioPSOLA/` - Text-to-speech using `PSOLAVocoder` (TD-PSOLA re-synthesis with pitch/speed control)
 - `G2PCustomDictionary/` - Adding custom pronunciations, phoneme conversion only (no audio)
 - `G2PNeural/` - Dictionary + neural + rule-based G2P fallback chain, phoneme conversion only (no audio)
+- `ProsodyNeural/` - Predicted vs. flat/default prosody through `FormantVocoder` and `PSOLAVocoder`
 
 
 ## Installation

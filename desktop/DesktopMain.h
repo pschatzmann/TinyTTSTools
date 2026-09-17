@@ -41,6 +41,8 @@
 #include "TinyTTSTools/Data/neural/G2PNeuralWeightsDE_data.h"
 #include "TinyTTSTools/Data/neural/G2PNeuralWeightsFR_data.h"
 #include "TinyTTSTools/Data/neural/G2PNeuralWeightsES_data.h"
+#include "TinyTTSTools/Prosody/ProsodyNeuralModel.h"
+#include "TinyTTSTools/Data/neural/ProsodyNeuralWeightsEN_data.h"
 
 #include <unistd.h>
 
@@ -101,6 +103,7 @@ class DesktopMain {
 
     if (!buildG2P(opt)) return 1;
     if (!buildVocoder(opt)) return 1;
+    buildProsody(opt);
     if (opt.full_dict) {
       if (opt.language == "de") {
         g2pDictionaryModel_.useCompactDictionary(COMPACT_OLAPH_DE);
@@ -148,6 +151,7 @@ class DesktopMain {
         std::fprintf(stderr, "TinyTTSTools.begin() failed\n");
         return 1;
       }
+      if (prosody_ready_) tts.setProsodyModel(&prosodyModel_);
       auto t0 = std::chrono::steady_clock::now();
       if (!speak(tts, text, opt)) {
         std::fprintf(stderr, "speech synthesis failed\n");
@@ -173,6 +177,7 @@ class DesktopMain {
       std::fprintf(stderr, "TinyTTSTools.begin() failed\n");
       return 1;
     }
+    if (prosody_ready_) tts.setProsodyModel(&prosodyModel_);
     if (!speak(tts, text, opt)) {
       std::fprintf(stderr, "speech synthesis failed\n");
       return 1;
@@ -235,6 +240,7 @@ class DesktopMain {
     float speed = 1.0f;               // 1.0 = normal rate
     bool full_dict = false;
     bool use_neural = false;
+    bool use_prosody = false;
     bool help_requested = false;
   };
 
@@ -292,6 +298,16 @@ class DesktopMain {
                   "                        doesn't cover, tried before the rule-based fallback.\n"
                   "                        Works with any --language (en/de/fr/es), each using\n"
                   "                        its own trained weights and vocabulary.\n"
+                  "  --prosody             Predict per-phoneme pitch contour, plus duration and\n"
+                  "                        voicing for vowels only (duration nudged short/medium/\n"
+                  "                        long, where long is the vocoder's own default,\n"
+                  "                        unchanged; consonants keep default duration/voicing\n"
+                  "                        untouched), with a small trained model (see\n"
+                  "                        setup/prosody-en/) instead of the vocoder's own flat\n"
+                  "                        defaults.\n"
+                  "                        English only (--language en); works with any --vocoder.\n"
+                  "                        Ignored together with --pitch/--speed -- those bypass\n"
+                  "                        the model with a single utterance-wide override instead.\n"
                   "\n"
                   "  -h, --help            Show this help text.\n",
                   prog, prog, prog);
@@ -358,6 +374,8 @@ class DesktopMain {
         opt.full_dict = true;
       } else if (a == "--neural") {
         opt.use_neural = true;
+      } else if (a == "--prosody") {
+        opt.use_prosody = true;
       } else if (!a.empty() && a[0] == '-' && a != "-") {
         std::fprintf(stderr, "unknown option: %s\n", a.c_str());
         printUsage(argv[0]);
@@ -449,6 +467,27 @@ class DesktopMain {
     return true;
   }
 
+  /**
+   * @brief Loads the English prosody model into prosodyModel_ when
+   * --prosody is given, setting prosody_ready_ on success.
+   * @details Never fatal: --prosody with a language other than en, or a
+   * failed weights load, just leaves prosody_ready_ false (a warning is
+   * printed) -- run() then falls through to the vocoder's own flat/
+   * default prosody exactly as if --prosody had been omitted.
+   */
+  void buildProsody(const Options& opt) {
+    if (!opt.use_prosody) return;
+    if (opt.language != "en") {
+      std::fprintf(stderr, "--prosody: only --language en has a trained model -- ignoring\n");
+      return;
+    }
+    if (prosodyModel_.begin(PROSODY_NEURAL_MODEL_WEIGHTS_EN, PROSODY_NEURAL_MODEL_WEIGHTS_EN_LEN)) {
+      prosody_ready_ = true;
+    } else {
+      std::fprintf(stderr, "--prosody: failed to load prosody weights -- falling back to default prosody\n");
+    }
+  }
+
   bool buildVocoder(const Options& opt) {
     std::string vocoder = opt.vocoder;
     if (opt.language != "en") {
@@ -537,6 +576,8 @@ class DesktopMain {
   G2PRuleBasedModelES g2pRulesES_;
   G2PHybridModel g2p_;                             ///< dictionary + language-specific rules,
                                                     ///< wired up by buildG2P()
+  ProsodyNeuralModel prosodyModel_;  ///< English prosody predictor, opt-in via --prosody
+  bool prosody_ready_ = false;       ///< true once buildProsody() has loaded prosodyModel_
   std::unique_ptr<AudioDictionary> diphone_dict_;  // must outlive vocoder_
   std::unique_ptr<VocoderBase> vocoder_;
   int sample_rate_ = 8000;

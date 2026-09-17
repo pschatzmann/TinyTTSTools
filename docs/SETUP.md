@@ -26,8 +26,10 @@ setup/
 ├── dictionary-de/, dictionary-fr/, dictionary-es/   # Each just its own OLaPh corpus
 │                                                     # (olaph_{lang}.txt)
 ├── neural-en/                   # Neural G2P training/export, English (trained, weights shipped)
-└── neural-de/, neural-fr/, neural-es/   # Same pipeline, scaffolded but NOT YET TRAINED
-                                          # (see "Neural G2P" below)
+├── neural-de/, neural-fr/, neural-es/   # Same pipeline, scaffolded but NOT YET TRAINED
+│                                         # (see "Neural G2P" below)
+└── prosody-en/                  # Neural prosody (duration/pitch-contour/voicing) training/
+                                  # export, English (see "Neural Prosody" below)
 ```
 
 See [ADDING_A_LANGUAGE.md](ADDING_A_LANGUAGE.md) for the end-to-end guide
@@ -267,4 +269,73 @@ All exported and validated -- `setup/neural-{fr,es,de}/g2p_model.bin`,
 `G2PNeuralModel.h` yet (no matching `PHONEME_TABLE`). See each directory's
 own `README.md`, and [ADDING_A_LANGUAGE.md](ADDING_A_LANGUAGE.md) for what
 finishing this would involve.
+
+## Neural Prosody (`prosody-en/`)
+
+A dependency-free (no TensorFlow Lite) bidirectional-GRU model that
+predicts per-phoneme `PhonemeSynthesisParams` (duration, pitch contour,
+voicing -- see `VocoderBase.h`) from the phoneme sequence
+(`src/TinyTTSTools/Prosody/ProsodyNeuralModel.h`), consumed identically by
+`FormantVocoder` and `PSOLAVocoder` -- see `examples/ProsodyNeural` and
+[TUTORIAL.md](TUTORIAL.md).
+
+**Current status: pitch contour applied to every phoneme; duration and
+voicing only to vowels.** Both went through real listening-test failures
+on their way to this state:
+
+1. Duration and voicing both initially shipped disabled after halting
+   pacing / sentence-final phonemes rendered unintelligible -- root
+   causes were found by auditing the training data directly and fixed in
+   `build_targets.py` (inflated word-boundary-gap measurements for
+   duration; a pitch tracker losing periodicity lock on quick/quiet
+   syllables for voicing), and the model retrained on the corrected data.
+2. Duration, re-enabled everywhere as the model's raw `duration_ms`
+   prediction, is genuine training data (real fluent speech measures
+   ~53% of `FormantRules.h`'s hand-tuned per-phoneme durations,
+   consistently across every phoneme class) but too disruptive to ship
+   wholesale (full-sentence timing dropped to ~50-65% of the vocoder's
+   own pacing) -- narrowed to vowels only, as one of three fixed speed
+   multipliers (`kShortSpeed`/`kMediumSpeed`/`kLongSpeed` -- see
+   `ProsodyNeuralModel.h`) rather than the raw value; "long" is exactly
+   the vocoder's own default, unscaled.
+3. Voicing, re-enabled everywhere, let individual low per-instance
+   predictions on naturally-voiced consonants (e.g. "L" in "planks"
+   predicting voicing=0.54) blend enough broadband noise into a
+   liquid/nasal recording to distort it into a different consonant
+   ("planks" rendered as "pschanks") -- narrowed to vowels only for the
+   same reason duration was: consonants' spectral identity is more
+   fragile under this kind of alteration than a vowel's.
+
+Consonants and SP/SIL now keep the vocoder's own default duration AND
+voicing completely untouched; only vowels vary in either. See "Currently
+shipped model" in `prosody-en/README.md` for the full history.
+
+Unlike the G2P models above (classification over a fixed phoneme
+vocabulary), this is a regression model, and unlike `neural-en/`'s
+forward-only encoder (letter-to-sound only needs left context), it runs
+the GRU in both directions -- prosody needs right context too (e.g.
+phrase-final lengthening depends on how much is left before the next
+pause).
+
+**Training data**: unlike the G2P models (trained from dictionary
+word-lists), this needs real speech with measured timing/pitch, which the
+library ships no corpus for. `prosody-en/build_targets.py` force-aligns
+LJSpeech (public domain) transcripts to their audio at the WORD level
+using a MIT-licensed, LibriSpeech-trained wav2vec2 CTC model
+(`torchaudio.pipelines.WAV2VEC2_ASR_BASE_960H`) -- deliberately NOT
+`torchaudio.pipelines.MMS_FA`, which does real phoneme-level alignment
+but is CC-BY-NC-4.0-licensed, which would leave the training data (and so
+indirectly the shipped weights) on shakier licensing ground. Phoneme-level
+timing within each word is then a proportional split of the word's
+*measured* duration, weighted by `duration_priors.py` (reusing
+`FormantRules.h`'s own hand-tuned per-phoneme durations as split weights,
+not as targets) -- an approximation, unlike the word-level timing and all
+inter-word pause/phrasing timing, which is directly measured. Pitch
+contour comes from `librosa.pyin`, normalized to per-phoneme
+`f0StartRatio`/`f0MidRatio`/`f0EndRatio` multipliers (never absolute Hz),
+so the model stays independent of LJSpeech's own speaker/pitch level.
+See `prosody-en/README.md` for the full pipeline walkthrough
+(`build_targets.py` -> `prepare_data.py` -> `train_prosody_model.py` ->
+`export_prosody_model.py` -> `validate_export.py`) and the exact licensing
+rationale.
 

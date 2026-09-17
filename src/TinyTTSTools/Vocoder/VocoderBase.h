@@ -227,6 +227,20 @@ class VocoderBase {
   virtual bool isReady() const { return true; }
 
   /**
+   * @brief Whether this vocoder's sayPhonemesWithParams() actually honors
+   * per-phoneme params, rather than refusing (see
+   * ConcatenatedAudioVocoder's override, which always returns false from
+   * sayPhonemesWithParams() and needs the whole sequence in one
+   * shared-params call instead).
+   * @details Lets a caller that has a per-phoneme
+   * std::vector<PhonemeSynthesisParams> ready (e.g. a prosody model, see
+   * ProsodyModelBase) check this BEFORE calling sayPhonemesWithParams(),
+   * so it can fall back to a single shared-params call instead of getting
+   * back a hard `false`/no-audio result for the whole utterance.
+   */
+  virtual bool supportsPerPhonemeParams() const { return true; }
+
+  /**
    * @brief Get vocoder type name
    * @return String identifying the vocoder type
    */

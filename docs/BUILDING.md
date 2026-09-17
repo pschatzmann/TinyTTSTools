@@ -130,7 +130,7 @@ echo "Hello world" | ./desktop/tinyttstools --stdout | aplay  # pipe-friendly
 
 See [desktop/README.md](../desktop/README.md) for the full option list
 (`--vocoder formant|phoneme|diphone|psola`, `--pitch`, `--speed`,
-`--full-dict`, `--file`, ...). This target needs `ADD_AUDIO_TOOLS=ON` (the
+`--full-dict`, `--neural`, `--prosody`, `--file`, ...). This target needs `ADD_AUDIO_TOOLS=ON` (the
 default) for `MiniAudioStream` playback, and fetches (or reuses a local
 sibling checkout of) [miniaudio](https://github.com/mackron/miniaudio) the
 first time it's configured.

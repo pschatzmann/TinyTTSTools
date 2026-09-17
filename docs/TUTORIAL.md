@@ -235,6 +235,38 @@ user input, a config file, or growing incrementally -- use
 `DynamicPhonemeDictionary` (`PhonemeDictionary/DynamicPhonemeDictionary.h`) via
 `useCompactDictionary()`, and call `add()`/`remove()` any time after.
 
+## Predicting prosody
+
+Every example above uses a flat, vocoder-default `PhonemeSynthesisParams`
+for every phoneme -- correct pronunciation, but no real pitch/voicing/
+duration variation. `ProsodyNeuralModel` predicts per-phoneme pitch
+contour (`f0StartRatio`/`f0MidRatio`/`f0EndRatio`) for every phoneme, plus
+duration and voicing for vowels only -- duration nudged into one of three
+fixed lengths (short/medium/long, where long is exactly the vocoder's own
+default, unscaled, rather than applied as the model's raw continuous
+prediction); consonants keep the vocoder's own default duration/voicing
+untouched (applying either to consonants distorted them badly enough in
+real listening tests to be worth avoiding entirely -- see
+`ProsodyNeuralModel.h` for the specifics), from the phoneme sequence,
+trained on forced-aligned real speech (see [SETUP.md](SETUP.md)'s "Neural
+Prosody" section); it works with any vocoder, since it only ever fills
+`PhonemeSynthesisParams`, never formants or audio data:
+
+```cpp
+#include "TinyTTSTools/Prosody/ProsodyNeuralModel.h"
+#include "TinyTTSTools/Data/neural/ProsodyNeuralWeightsEN_data.h"
+
+ProsodyNeuralModel prosody;
+prosody.begin(PROSODY_NEURAL_MODEL_WEIGHTS_EN, PROSODY_NEURAL_MODEL_WEIGHTS_EN_LEN);
+
+tts.setProsodyModel(&prosody);  // opt-in; omit for the vocoder's own flat default
+tts.say("The quick brown fox jumps over the lazy dog.");
+```
+
+`setProsodyModel(nullptr)` (the default) goes back to unchanged flat
+prosody. See `examples/ProsodyNeural` for a side-by-side comparison
+through both `FormantVocoder` and `PSOLAVocoder`.
+
 ## Choosing a language
 
 German, French, and Spanish each have the same small built-in dictionary +

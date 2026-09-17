@@ -39,6 +39,12 @@ data + the code that data requires:
 | [`G2PNeuralModel`](https://pschatzmann.github.io/TinyTTSTools/classG2PNeuralModel.html) | GRU weights (`G2PNeuralWeightsEN_data.h`, English) | ~970KB *(measured: 992,716 bytes)* | No RAM overhead beyond a small decode buffer (no tensor arena, no runtime library); ~74% exact-match on words outside a dictionary. French (`G2PNeuralWeightsFR_data.h`, ~917KB, 94.8% val exact-match), Spanish (`G2PNeuralWeightsES_data.h`, ~958KB, 98.7% val exact-match) and German (`G2PNeuralWeightsDE_data.h`, ~1.1MB, 71.2% val exact-match -- trained on the full unfiltered corpus, lower accuracy reflects German's larger/harder vocabulary) are all trained too, but none are yet wired into `G2PNeuralModel.h`'s output table |
 | [`G2PDictionaryNeuralAndRulesModel`](https://pschatzmann.github.io/TinyTTSTools/classG2PDictionaryNeuralAndRulesModel.html) | Default dictionary + rules, neural weights opt-in | ~10KB, +~970KB once `getNeuralModel().begin()` is called | Neural weights are never loaded automatically -- zero cost unless you opt in |
 
+## Prosody models (phoneme sequence -> duration/pitch-contour/voicing)
+
+| Class | Data required | Flash cost | Notes |
+|---|---|---|---|
+| [`ProsodyNeuralModel`](https://pschatzmann.github.io/TinyTTSTools/classProsodyNeuralModel.html) | Bidirectional-GRU weights (`ProsodyNeuralWeightsEN_data.h`, English) | ~246KB *(measured: 251,424 bytes, hidden_dim=128)* | No RAM overhead beyond per-utterance hidden-state buffers (no tensor arena, no runtime library); opt-in via `TinyTTSTools::setProsodyModel()` -- zero cost unless wired up, same convention as `G2PNeuralModel`. **Pitch contour is applied to every phoneme; duration and voicing only to vowels** -- duration as one of three discrete speed multipliers (short/medium/long, long == the vocoder's own untouched default) rather than the model's raw prediction. Both restrictions came from real listening-test failures on consonants: duration applied everywhere made speech run at ~50-65% of normal pacing (genuine training data, too disruptive to ship); voicing applied everywhere let individual low predictions on naturally-voiced consonants (e.g. "L" in "planks") blend enough broadband noise into a liquid/nasal recording to distort it into a different consonant ("planks" -> "pschanks"). See [SETUP.md](SETUP.md)'s "Neural Prosody" section for the full history. Trained on 2,107 forced-aligned LJSpeech utterances (a subsample of the full 13.1k corpus); best validation loss 0.422 (smooth-L1 + BCE, mixed-unit -- not directly comparable to the G2P models' exact-match percentages) |
+
 ## Loading runtime data into PSRAM (ESP32)
 
 Everything in the tables above is PROGMEM-embedded (compiled into flash), so
@@ -59,7 +65,11 @@ a similar scale to the CMU dictionary; PSRAM is still the safer choice
 over internal RAM given how little headroom is typically left on an ESP32
 once WiFi/BLE buffers and the rest of the sketch are accounted for.
 `G2PNeuralModelSD` (`data/neural/g2p_model_*.bin`) is the same pattern for
-the neural G2P weights (~970KB for English).
+the neural G2P weights (~970KB for English). The prosody model's weights
+are exported to `data/neural/prosody_model_en.bin` in the same raw binary
+format `ProsodyNeuralModel::begin()` parses, ready for the same
+read-into-a-buffer-then-`begin()` pattern (no dedicated `ProsodyNeuralModelSD`
+class exists yet -- add one analogous to `G2PNeuralModelSD` if you need it).
 
 All these classes (and `SDSoundEntry`/`AudioEncodedDictionary`) take an
 `Allocator` template parameter, defaulted to `std::allocator<uint8_t>` so
@@ -106,7 +116,8 @@ vocoder's synthesis buffer.
 - Dictionary and neural-model figures marked *measured* were obtained directly from this
   repo's shipped data: `sizeof(COMPACT_PHONEME_DICTIONARY_ENData)` for the default
   dictionary, the summed array sizes in `CompactCmuDictionaryEN_data.h` for the full CMU
-  dictionary, and `G2P_NEURAL_MODEL_WEIGHTS_EN_LEN` for the neural model's weights.
+  dictionary, `G2P_NEURAL_MODEL_WEIGHTS_EN_LEN` for the G2P neural model's weights, and
+  `PROSODY_NEURAL_MODEL_WEIGHTS_EN_LEN` for the prosody model's.
 - See [SETUP.md](SETUP.md) for how each of these data files is generated.
 
 **Caveat**: these are desktop (x86-64 gcc) measurements, useful for relative

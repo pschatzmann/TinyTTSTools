@@ -31,6 +31,7 @@
 #include "TinyTTSTools/Vocoder/FormantVocoder.h"
 #include "TinyTTSTools/Vocoder/PhonemeVocoder.h"
 #include "TinyTTSTools/Vocoder/VocoderBase.h"
+#include "TinyTTSTools/Prosody/ProsodyModelBase.h"
 
 // Desktop test-build convenience: example sketches are written against a
 // real I2SStream (I2S hardware output), so on a desktop/CI build (no I2S
@@ -120,6 +121,19 @@ class TinyTTSTools {
   void setSpeechErrorCallback(SpeechErrorCallback callback) {
     errorCallback_ = callback;
   }
+
+  /**
+   * @brief Set an optional prosody model to predict per-phoneme
+   * duration/pitch-contour/voicing
+   * @param prosody Non-owning pointer, must outlive this object; pass
+   * nullptr (the default) to go back to the vocoder's own flat/default
+   * prosody.
+   * @details When set, sayPhonemes() predicts a PhonemeSynthesisParams
+   * per phoneme via prosody->predict() and routes through
+   * sayPhonemesWithParams() instead of the context-blind default path.
+   * Fully opt-in: without calling this, behavior is unchanged.
+   */
+  void setProsodyModel(ProsodyModelBase* prosody) { prosody_ = prosody; }
 
   /**
    * @brief Convert text to phoneme sequence
@@ -226,22 +240,46 @@ class TinyTTSTools {
       return false;
     }
 
-    // Join into ONE space-separated sequence and make a single call, rather
-    // than calling sayPhoneme() once per individual phoneme token. Every
-    // vocoder that needs multi-phoneme context (DiphoneVocoder to form any
-    // diphone pair at all; PhonemeVocoder for cross-unit lookahead/
-    // coarticulation) only gets that context from the phonemes it sees
-    // *within one call* -- calling one phoneme at a time silently starved
-    // them of it: DiphoneVocoder in particular can't form a diphone at all
-    // from a single phoneme, so it fell back to treating every phoneme as
-    // its own isolated one-phoneme "word", audibly fragmenting all speech.
-    std::string joined;
-    for (const std::string& phoneme : phonemes) {
-      if (phoneme.empty()) continue;
-      if (!joined.empty()) joined += ' ';
-      joined += phoneme;
+    bool success;
+    bool usePerPhonemeParams = prosody_ && synth_ && synth_->supportsPerPhonemeParams();
+    if (prosody_ && synth_ && !usePerPhonemeParams) {
+      // ConcatenatedAudioVocoder (DiphoneVocoder/PhonemeVocoder) refuses
+      // sayPhonemesWithParams() outright (needs the whole sequence in one
+      // shared-params call for cross-unit context) -- calling it anyway
+      // would silently produce NO audio for this whole utterance, not
+      // just lose prosody. Warn once and fall through to the flat/
+      // default path below instead.
+      TTS_LOGW("TinyTTSTools: prosody model set, but this vocoder doesn't "
+                "support per-phoneme params -- falling back to default "
+                "prosody for this call");
     }
-    bool success = sayPhoneme(phonemeType, joined);
+    if (usePerPhonemeParams) {
+      // Prosody model needs the whole phoneme sequence for context (e.g.
+      // phrase-final lengthening, upcoming stress) -- predict once per
+      // sayPhonemes() call, then route through the existing
+      // sayPhonemesWithParams() rather than the context-blind joined-
+      // string path below.
+      std::vector<PhonemeSynthesisParams> params = prosody_->predict(phonemes);
+      success = sayPhonemesWithParams(phonemeType, phonemes, params);
+    } else {
+      // Join into ONE space-separated sequence and make a single call,
+      // rather than calling sayPhoneme() once per individual phoneme
+      // token. Every vocoder that needs multi-phoneme context
+      // (DiphoneVocoder to form any diphone pair at all; PhonemeVocoder
+      // for cross-unit lookahead/coarticulation) only gets that context
+      // from the phonemes it sees *within one call* -- calling one
+      // phoneme at a time silently starved them of it: DiphoneVocoder in
+      // particular can't form a diphone at all from a single phoneme, so
+      // it fell back to treating every phoneme as its own isolated
+      // one-phoneme "word", audibly fragmenting all speech.
+      std::string joined;
+      for (const std::string& phoneme : phonemes) {
+        if (phoneme.empty()) continue;
+        if (!joined.empty()) joined += ' ';
+        joined += phoneme;
+      }
+      success = sayPhoneme(phonemeType, joined);
+    }
 
     // Signal completion
     if (completeCallback_) {
@@ -351,6 +389,7 @@ class TinyTTSTools {
   SpeechErrorCallback errorCallback_ = nullptr;  ///< Error callback function
   G2PModelBase* g2p_ = nullptr;   ///< Grapheme-to-phoneme converter
   VocoderBase* synth_ = nullptr;  ///< Audio synthesizer/synth
+  ProsodyModelBase* prosody_ = nullptr;  ///< Optional per-phoneme prosody predictor
   bool initialized_ = false;      ///< Initialization status flag
   Print* p_out_ = nullptr;  ///< Print output object for receiving synthesized
                             ///< PCM audio data
