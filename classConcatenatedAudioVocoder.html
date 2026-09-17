@@ -114,6 +114,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a197bad60ad453b9245ceff557d43b342"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConcatenatedAudioVocoder.html#a197bad60ad453b9245ceff557d43b342">sayPhonemesWithParams</a> (<a class="el" href="TTSTypes_8h.html#a8304a010942f858a2d6f0d670a00a469">PhonemeType</a> phonemeType, const std::vector&lt; std::string &gt; &amp;phonemes, const std::vector&lt; <a class="el" href="structPhonemeSynthesisParams.html">PhonemeSynthesisParams</a> &gt; &amp;params, <a class="el" href="classPrint.html">::Print</a> &amp;out) override</td></tr>
 <tr class="memdesc:a197bad60ad453b9245ceff557d43b342"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refuses per-phoneme params: unlike PSOLAVocoder/FormantVocoder, this vocoder needs the whole sequence in one call for cross-unit context (<a class="el" href="classDiphoneVocoder.html" title="Diphone-based speech synthesizer with advanced concatenation.">DiphoneVocoder</a> can't form a diphone at all from a single phoneme; <a class="el" href="classPhonemeVocoder.html" title="Phoneme-based speech synthesizer with advanced concatenation.">PhonemeVocoder</a> loses lookahead/coarticulation) &ndash; silently falling back to the base class's one-phoneme-at-a-time default would quietly fragment speech quality with no indication why. Use the single-params <a class="el" href="classVocoderBase.html#a1c97e201bc95cac01aa8833713a04973" title="Say/synthesize audio for a phoneme with optional synthesis overrides.">sayPhoneme()</a>/sayPhonemes() overload instead.  <br /></td></tr>
 <tr class="separator:a197bad60ad453b9245ceff557d43b342"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a50eed039f54e66dbe6f6f26e02031e4c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConcatenatedAudioVocoder.html#a50eed039f54e66dbe6f6f26e02031e4c">supportsPerPhonemeParams</a> () const override</td></tr>
+<tr class="separator:a50eed039f54e66dbe6f6f26e02031e4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab96b6dae7c6422df442505acd41d359a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConcatenatedAudioVocoder.html#ab96b6dae7c6422df442505acd41d359a">setFadeOutDuration</a> (float durationMs)</td></tr>
 <tr class="memdesc:ab96b6dae7c6422df442505acd41d359a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the fade-out duration.  <br /></td></tr>
 <tr class="separator:ab96b6dae7c6422df442505acd41d359a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -155,6 +157,9 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~VocoderBase</b> (
 <tr class="memitem:a17931669a729cb59de016aa16e7719e5 inherit pub_methods_classVocoderBase"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVocoderBase.html#a17931669a729cb59de016aa16e7719e5">isReady</a> () const</td></tr>
 <tr class="memdesc:a17931669a729cb59de016aa16e7719e5 inherit pub_methods_classVocoderBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if vocoder is ready for synthesis.  <br /></td></tr>
 <tr class="separator:a17931669a729cb59de016aa16e7719e5 inherit pub_methods_classVocoderBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f5c764c16308ee13eed62aa46554c96 inherit pub_methods_classVocoderBase"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVocoderBase.html#a2f5c764c16308ee13eed62aa46554c96">supportsPerPhonemeParams</a> () const</td></tr>
+<tr class="memdesc:a2f5c764c16308ee13eed62aa46554c96 inherit pub_methods_classVocoderBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this vocoder's <a class="el" href="classVocoderBase.html#ab0c3417a133820f3d48f8ba15cb45288" title="Say/synthesize a sequence of phonemes, each with its own independent synthesis overrides (e....">sayPhonemesWithParams()</a> actually honors per-phoneme params, rather than refusing (see <a class="el" href="classConcatenatedAudioVocoder.html" title="Abstract base class for audio concatenation with click-free transitions.">ConcatenatedAudioVocoder</a>'s override, which always returns false from <a class="el" href="classVocoderBase.html#ab0c3417a133820f3d48f8ba15cb45288" title="Say/synthesize a sequence of phonemes, each with its own independent synthesis overrides (e....">sayPhonemesWithParams()</a> and needs the whole sequence in one shared-params call instead).  <br /></td></tr>
+<tr class="separator:a2f5c764c16308ee13eed62aa46554c96 inherit pub_methods_classVocoderBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3851d4eb6c02d2cad7193bf0db7710e1 inherit pub_methods_classVocoderBase"><td class="memItemLeft" align="right" valign="top">virtual std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classVocoderBase.html#a3851d4eb6c02d2cad7193bf0db7710e1">getType</a> () const =0</td></tr>
 <tr class="memdesc:a3851d4eb6c02d2cad7193bf0db7710e1 inherit pub_methods_classVocoderBase"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get vocoder type name.  <br /></td></tr>
 <tr class="separator:a3851d4eb6c02d2cad7193bf0db7710e1 inherit pub_methods_classVocoderBase"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1355,6 +1360,34 @@ Additional Inherited Members</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a50eed039f54e66dbe6f6f26e02031e4c" name="a50eed039f54e66dbe6f6f26e02031e4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50eed039f54e66dbe6f6f26e02031e4c">&#9670;&#160;</a></span>supportsPerPhonemeParams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConcatenatedAudioVocoder::supportsPerPhonemeParams </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>false &ndash; see <a class="el" href="classConcatenatedAudioVocoder.html#a197bad60ad453b9245ceff557d43b342" title="Refuses per-phoneme params: unlike PSOLAVocoder/FormantVocoder, this vocoder needs the whole sequence...">sayPhonemesWithParams()</a>'s doc above. Lets a caller with per-phoneme params ready (e.g. <a class="el" href="classTinyTTSTools.html" title="Main Text-to-Speech engine class.">TinyTTSTools</a>, driven by a <a class="el" href="classProsodyModelBase.html" title="Abstract base class for models that predict per-phoneme synthesis prosody (duration/pitch contour/voi...">ProsodyModelBase</a>) check this first and fall back to a single shared-params <a class="el" href="classVocoderBase.html#a1c97e201bc95cac01aa8833713a04973" title="Say/synthesize audio for a phoneme with optional synthesis overrides.">sayPhoneme()</a> call instead of getting back a hard <code>false</code>/no-audio result for the whole utterance. </dd></dl>
+
+<p>Reimplemented from <a class="el" href="classVocoderBase.html#a2f5c764c16308ee13eed62aa46554c96">VocoderBase</a>.</p>
 
 </div>
 </div>

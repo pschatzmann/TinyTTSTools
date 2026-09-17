@@ -8,5 +8,6 @@ var searchData=
   ['phonemetype_5f_5',['phonemeType_',['../classAudioDictionary.html#a2b7e75e56b9d2f5bc66342088b704556',1,'AudioDictionary']]],
   ['pitchfallpersec_6',['pitchFallPerSec',['../structFormantVoiceConfig.html#a43a09704f18caf529954cded2b9d57bb',1,'FormantVoiceConfig']]],
   ['pitchhz_7',['pitchHz',['../structPhonemeSynthesisParams.html#aa61430ce4c122919e9b8b7fc5384e013',1,'PhonemeSynthesisParams']]],
-  ['postalveolargain_8',['postalveolarGain',['../structFormantVoiceConfig.html#a297cddb142170eedc5bda8a112beeb09',1,'FormantVoiceConfig']]]
+  ['postalveolargain_8',['postalveolarGain',['../structFormantVoiceConfig.html#a297cddb142170eedc5bda8a112beeb09',1,'FormantVoiceConfig']]],
+  ['prosody_5f_9',['prosody_',['../classTinyTTSTools.html#aaba642f489ae4349648ce4fbf43930d5',1,'TinyTTSTools']]]
 ];

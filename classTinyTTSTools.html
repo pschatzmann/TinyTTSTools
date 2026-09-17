@@ -87,13 +87,14 @@ Collaboration diagram for TinyTTSTools:</div>
 <div class="dyncontent">
 <div class="center"><img src="classTinyTTSTools__coll__graph.png" border="0" usemap="#aTinyTTSTools_coll__map" alt="Collaboration graph"/></div>
 <map name="aTinyTTSTools_coll__map" id="aTinyTTSTools_coll__map">
-<area shape="rect" title="Main Text&#45;to&#45;Speech engine class." alt="" coords="174,269,281,295"/>
+<area shape="rect" title="Main Text&#45;to&#45;Speech engine class." alt="" coords="261,269,367,295"/>
 <area shape="rect" href="structTTSConfig.html" title="TTS Configuration structure." alt="" coords="5,181,92,207"/>
 <area shape="rect" href="classG2PModelBase.html" title="Base class for Grapheme&#45;to&#45;Phoneme conversion models." alt="" coords="117,181,237,207"/>
 <area shape="rect" href="classVocoderBase.html" title="Base class for audio synthesis implementations." alt="" coords="261,181,367,207"/>
 <area shape="rect" href="classPhonemes.html" title="Phoneme representation translator and timing information." alt="" coords="269,93,359,119"/>
 <area shape="rect" href="structPhonemeInfo.html" title="Structure for phoneme representation mapping." alt="" coords="260,5,368,31"/>
-<area shape="rect" href="classPrint.html" title="Mock Print class for non&#45;Arduino environments." alt="" coords="392,181,444,207"/>
+<area shape="rect" href="classProsodyModelBase.html" title="Abstract base class for models that predict per&#45;phoneme synthesis prosody (duration/pitch contour/voi..." alt="" coords="391,181,538,207"/>
+<area shape="rect" href="classPrint.html" title="Mock Print class for non&#45;Arduino environments." alt="" coords="563,181,615,207"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -117,6 +118,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6ecf3f0d37b7d721bc6b8b36b870e216"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTinyTTSTools.html#a6ecf3f0d37b7d721bc6b8b36b870e216">setSpeechErrorCallback</a> (<a class="el" href="TTSTypes_8h.html#a6108ef6b04ce99429e6e75f674d81006">SpeechErrorCallback</a> callback)</td></tr>
 <tr class="memdesc:a6ecf3f0d37b7d721bc6b8b36b870e216"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set speech error callback.  <br /></td></tr>
 <tr class="separator:a6ecf3f0d37b7d721bc6b8b36b870e216"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e3bbc68d8bbe96b22f221760620586f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTinyTTSTools.html#a8e3bbc68d8bbe96b22f221760620586f">setProsodyModel</a> (<a class="el" href="classProsodyModelBase.html">ProsodyModelBase</a> *prosody)</td></tr>
+<tr class="memdesc:a8e3bbc68d8bbe96b22f221760620586f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set an optional prosody model to predict per-phoneme duration/pitch-contour/voicing.  <br /></td></tr>
+<tr class="separator:a8e3bbc68d8bbe96b22f221760620586f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a16adc035ed32e7410b5eba7e57c01009"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTinyTTSTools.html#a16adc035ed32e7410b5eba7e57c01009">toPhonemes</a> (const std::string &amp;text)</td></tr>
 <tr class="memdesc:a16adc035ed32e7410b5eba7e57c01009"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert text to phoneme sequence.  <br /></td></tr>
 <tr class="separator:a16adc035ed32e7410b5eba7e57c01009"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -175,6 +179,10 @@ Protected Attributes</h2></td></tr>
 <a class="el" href="classVocoderBase.html">VocoderBase</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>synth_</b> = nullptr</td></tr>
 <tr class="memdesc:ab42b3811b35108a4a8c14a03f286edff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Audio synthesizer/synth. <br /></td></tr>
 <tr class="separator:ab42b3811b35108a4a8c14a03f286edff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaba642f489ae4349648ce4fbf43930d5"><td class="memItemLeft" align="right" valign="top"><a id="aaba642f489ae4349648ce4fbf43930d5" name="aaba642f489ae4349648ce4fbf43930d5"></a>
+<a class="el" href="classProsodyModelBase.html">ProsodyModelBase</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>prosody_</b> = nullptr</td></tr>
+<tr class="memdesc:aaba642f489ae4349648ce4fbf43930d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional per-phoneme prosody predictor. <br /></td></tr>
+<tr class="separator:aaba642f489ae4349648ce4fbf43930d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4ad2de122af7f7dcc13fa30e78a5c411"><td class="memItemLeft" align="right" valign="top"><a id="a4ad2de122af7f7dcc13fa30e78a5c411" name="a4ad2de122af7f7dcc13fa30e78a5c411"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>initialized_</b> = false</td></tr>
 <tr class="memdesc:a4ad2de122af7f7dcc13fa30e78a5c411"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialization status flag. <br /></td></tr>
@@ -752,6 +760,41 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>initialized_</b> = fa
   </dd>
 </dl>
 <p>Allows changing the output destination after construction. The <a class="el" href="classPrint.html" title="Mock Print class for non-Arduino environments.">Print</a> object will receive raw PCM audio data during synthesis. </p>
+
+</div>
+</div>
+<a id="a8e3bbc68d8bbe96b22f221760620586f" name="a8e3bbc68d8bbe96b22f221760620586f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e3bbc68d8bbe96b22f221760620586f">&#9670;&#160;</a></span>setProsodyModel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TinyTTSTools::setProsodyModel </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classProsodyModelBase.html">ProsodyModelBase</a> *&#160;</td>
+          <td class="paramname"><em>prosody</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set an optional prosody model to predict per-phoneme duration/pitch-contour/voicing. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prosody</td><td>Non-owning pointer, must outlive this object; pass nullptr (the default) to go back to the vocoder's own flat/default prosody.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>When set, <a class="el" href="classTinyTTSTools.html#abd6fe5af6dd6cc335571728e7c46f991" title="Synthesize audio from a sequence of phonemes.">sayPhonemes()</a> predicts a <a class="el" href="structPhonemeSynthesisParams.html" title="Optional per-call synthesis attributes for sayPhoneme()">PhonemeSynthesisParams</a> per phoneme via prosody-&gt;predict() and routes through <a class="el" href="classTinyTTSTools.html#ab17cd6433253e68751fa2e5297ec02ab" title="Synthesize a sequence of phonemes, each with its own independent synthesis overrides (e....">sayPhonemesWithParams()</a> instead of the context-blind default path. Fully opt-in: without calling this, behavior is unchanged. </p>
 
 </div>
 </div>

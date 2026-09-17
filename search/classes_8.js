@@ -17,6 +17,8 @@ var searchData=
   ['phonemevocoder_14',['PhonemeVocoder',['../classPhonemeVocoder.html',1,'']]],
   ['phonemewordsource_15',['PhonemeWordSource',['../structPhonemeWordSource.html',1,'']]],
   ['print_16',['Print',['../classPrint.html',1,'']]],
-  ['psolavocoder_17',['PSOLAVocoder',['../classPSOLAVocoder.html',1,'']]],
-  ['psramallocator_18',['PsramAllocator',['../structPsramAllocator.html',1,'']]]
+  ['prosodymodelbase_17',['ProsodyModelBase',['../classProsodyModelBase.html',1,'']]],
+  ['prosodyneuralmodel_18',['ProsodyNeuralModel',['../classProsodyNeuralModel.html',1,'']]],
+  ['psolavocoder_19',['PSOLAVocoder',['../classPSOLAVocoder.html',1,'']]],
+  ['psramallocator_20',['PsramAllocator',['../structPsramAllocator.html',1,'']]]
 ];

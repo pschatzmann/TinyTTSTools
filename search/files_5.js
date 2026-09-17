@@ -12,6 +12,8 @@ var searchData=
   ['phonememodifiers_2eh_9',['PhonemeModifiers.h',['../PhonemeModifiers_8h.html',1,'']]],
   ['phonemes_2eh_10',['Phonemes.h',['../Phonemes_8h.html',1,'']]],
   ['phonemevocoder_2eh_11',['PhonemeVocoder.h',['../PhonemeVocoder_8h.html',1,'']]],
-  ['psolavocoder_2eh_12',['PSOLAVocoder.h',['../PSOLAVocoder_8h.html',1,'']]],
-  ['psramallocator_2eh_13',['PsramAllocator.h',['../PsramAllocator_8h.html',1,'']]]
+  ['prosodymodelbase_2eh_12',['ProsodyModelBase.h',['../ProsodyModelBase_8h.html',1,'']]],
+  ['prosodyneuralmodel_2eh_13',['ProsodyNeuralModel.h',['../ProsodyNeuralModel_8h.html',1,'']]],
+  ['psolavocoder_2eh_14',['PSOLAVocoder.h',['../PSOLAVocoder_8h.html',1,'']]],
+  ['psramallocator_2eh_15',['PsramAllocator.h',['../PsramAllocator_8h.html',1,'']]]
 ];
