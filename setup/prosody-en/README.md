@@ -203,6 +203,22 @@ already applied to duration. No further data/training changes were needed
 for Round 2 -- both fixes are pure C++-side scope restrictions in
 `predict()`.
 
+**Round 3 -- pitch contour had a different kind of bug, caught before any
+listening-test report this time**: each phoneme's `f0Start/Mid/EndRatio`
+is predicted independently (the regression head has no term tying
+position i's `f0EndRatio` to position i+1's `f0StartRatio`), and auditing
+real predictions found boundary jumps up to 0.23 -- a 23% instantaneous
+pitch change between adjacent phonemes. Reported as "the vowels have
+different frequencies" (they don't connect smoothly into one continuous
+contour). Unlike Rounds 1-2, this didn't need retraining or narrowing
+scope: `predict()` now runs a continuity pass after the raw predictions
+(average each boundary, assign that shared value to both sides), which
+is a cheap, guaranteed-correct fix rather than something a training-time
+loss term would only encourage statistically. Boundaries touching an
+unrecognized phoneme (left at the struct's default `1.0`, not a real
+prediction) are skipped, so a vocabulary gap doesn't contaminate a real
+neighbor's contour.
+
 `build_targets.py` also now caches the expensive alignment step
 (`--align-cache`, `align_utterance()`/`build_targets_from_alignment()`
 are separate functions) -- retraining after a pitch/voicing-only change

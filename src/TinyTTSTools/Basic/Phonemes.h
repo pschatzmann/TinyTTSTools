@@ -511,57 +511,57 @@ class Phonemes {
       {"SP", "∅", "_", 30, PhonemeClass::Silence, 1},    // short pause
 
       // Vowels (longer duration: 120-180ms)
-      {"AA", "ɑ", "A", 150, PhonemeClass::Phoneme, 2},    // father, hot
-      {"AE", "æ", "{", 130, PhonemeClass::Phoneme, 3},    // cat, hat
-      {"AH", "ʌ", "V", 120, PhonemeClass::Phoneme, 4},    // cut, but
-      {"AH0", "ə", "@", 80, PhonemeClass::Phoneme, 5},    // schwa (unstressed)
-      {"AO", "ɔ", "O", 160, PhonemeClass::Phoneme, 6},    // caught, saw
-      {"AW", "aʊ", "aU", 180, PhonemeClass::Phoneme, 7},  // how, now
-      {"AY", "aɪ", "aI", 180, PhonemeClass::Phoneme, 8},  // my, eye
-      {"EH", "ɛ", "E", 130, PhonemeClass::Phoneme, 9},    // bet, red
-      {"ER", "ɝ", "3\\", 140, PhonemeClass::Phoneme, 10},  // bird, hurt (stressed)
-      {"ER0", "ɚ", "@\\", 90, PhonemeClass::Phoneme, 11},  // butter (unstressed)
-      {"EY", "eɪ", "eI", 170, PhonemeClass::Phoneme, 12}, // bay, say
+      {"AA", "ɑ", "A", 134, PhonemeClass::Phoneme, 2},    // father, hot
+      {"AE", "æ", "{", 128, PhonemeClass::Phoneme, 3},    // cat, hat
+      {"AH", "ʌ", "V", 116, PhonemeClass::Phoneme, 4},    // cut, but
+      {"AH0", "ə", "@", 104, PhonemeClass::Phoneme, 5},    // schwa (unstressed)
+      {"AO", "ɔ", "O", 134, PhonemeClass::Phoneme, 6},    // caught, saw
+      {"AW", "aʊ", "aU", 168, PhonemeClass::Phoneme, 7},  // how, now
+      {"AY", "aɪ", "aI", 174, PhonemeClass::Phoneme, 8},  // my, eye
+      {"EH", "ɛ", "E", 110, PhonemeClass::Phoneme, 9},    // bet, red
+      {"ER", "ɝ", "3\\", 151, PhonemeClass::Phoneme, 10},  // bird, hurt (stressed)
+      {"ER0", "ɚ", "@\\", 145, PhonemeClass::Phoneme, 11},  // butter (unstressed)
+      {"EY", "eɪ", "eI", 163, PhonemeClass::Phoneme, 12}, // bay, say
       {"IH", "ɪ", "I", 110, PhonemeClass::Phoneme, 13},   // bit, hit
-      {"IY", "i", "i", 140, PhonemeClass::Phoneme, 14},   // beat, see
-      {"OW", "oʊ", "oU", 170, PhonemeClass::Phoneme, 15}, // boat, show
-      {"OY", "ɔɪ", "OI", 180, PhonemeClass::Phoneme, 16}, // boy, toy
-      {"UH", "ʊ", "U", 120, PhonemeClass::Phoneme, 17},   // book, good
-      {"UW", "u", "u", 150, PhonemeClass::Phoneme, 18},   // boot, two
+      {"IY", "i", "i", 134, PhonemeClass::Phoneme, 14},   // beat, see
+      {"OW", "oʊ", "oU", 168, PhonemeClass::Phoneme, 15}, // boat, show
+      {"OY", "ɔɪ", "OI", 163, PhonemeClass::Phoneme, 16}, // boy, toy
+      {"UH", "ʊ", "U", 99, PhonemeClass::Phoneme, 17},   // book, good
+      {"UW", "u", "u", 122, PhonemeClass::Phoneme, 18},   // boot, two
 
       // Stops (short: 60-80ms)
-      {"B", "b", "b", 70, PhonemeClass::Phoneme, 19},  // big, job
-      {"D", "d", "d", 60, PhonemeClass::Phoneme, 20},  // dog, bad
-      {"G", "ɡ", "g", 70, PhonemeClass::Phoneme, 21},  // go, big
-      {"K", "k", "k", 80, PhonemeClass::Phoneme, 22},  // cat, back
-      {"P", "p", "p", 80, PhonemeClass::Phoneme, 23},  // put, cup
-      {"T", "t", "t", 70, PhonemeClass::Phoneme, 24},  // tea, cat
+      {"B", "b", "b", 99, PhonemeClass::Phoneme, 19},  // big, job
+      {"D", "d", "d", 87, PhonemeClass::Phoneme, 20},  // dog, bad
+      {"G", "ɡ", "g", 104, PhonemeClass::Phoneme, 21},  // go, big
+      {"K", "k", "k", 116, PhonemeClass::Phoneme, 22},  // cat, back
+      {"P", "p", "p", 110, PhonemeClass::Phoneme, 23},  // put, cup
+      {"T", "t", "t", 99, PhonemeClass::Phoneme, 24},  // tea, cat
 
       // Fricatives (longer: 90-130ms)
-      {"DH", "ð", "D", 100, PhonemeClass::Phoneme, 25}, // this, mother
-      {"F", "f", "f", 120, PhonemeClass::Phoneme, 26},  // fish, if
-      {"HH", "h", "h", 90, PhonemeClass::Phoneme, 27},  // house, ahead
-      {"S", "s", "s", 130, PhonemeClass::Phoneme, 28},  // see, yes
-      {"SH", "ʃ", "S", 120, PhonemeClass::Phoneme, 29},  // she, fish
-      {"TH", "θ", "T", 110, PhonemeClass::Phoneme, 30},  // think, math
-      {"V", "v", "v", 100, PhonemeClass::Phoneme, 31},  // very, have
-      {"Z", "z", "z", 110, PhonemeClass::Phoneme, 32},  // zero, his
-      {"ZH", "ʒ", "Z", 110, PhonemeClass::Phoneme, 33}, // measure, vision
+      {"DH", "ð", "D", 87, PhonemeClass::Phoneme, 25}, // this, mother
+      {"F", "f", "f", 128, PhonemeClass::Phoneme, 26},  // fish, if
+      {"HH", "h", "h", 128, PhonemeClass::Phoneme, 27},  // house, ahead
+      {"S", "s", "s", 128, PhonemeClass::Phoneme, 28},  // see, yes
+      {"SH", "ʃ", "S", 168, PhonemeClass::Phoneme, 29},  // she, fish
+      {"TH", "θ", "T", 125, PhonemeClass::Phoneme, 30},  // think, math
+      {"V", "v", "v", 99, PhonemeClass::Phoneme, 31},  // very, have
+      {"Z", "z", "z", 139, PhonemeClass::Phoneme, 32},  // zero, his
+      {"ZH", "ʒ", "Z", 139, PhonemeClass::Phoneme, 33}, // measure, vision
 
       // Affricates (medium: 100-120ms)
-      {"CH", "tʃ", "tS", 120, PhonemeClass::Phoneme, 34}, // chair, match
-      {"JH", "dʒ", "dZ", 110, PhonemeClass::Phoneme, 35}, // jump, bridge
+      {"CH", "tʃ", "tS", 157, PhonemeClass::Phoneme, 34}, // chair, match
+      {"JH", "dʒ", "dZ", 145, PhonemeClass::Phoneme, 35}, // jump, bridge
 
       // Liquids and Glides (medium: 80-110ms)
-      {"L", "l", "l", 100, PhonemeClass::Phoneme, 36},  // like, bell
-      {"R", "ɹ", "r\\", 90, PhonemeClass::Phoneme, 37}, // red, car
-      {"W", "w", "w", 80, PhonemeClass::Phoneme, 38},   // we, away
-      {"Y", "j", "j", 70, PhonemeClass::Phoneme, 39},   // yes, you
+      {"L", "l", "l", 104, PhonemeClass::Phoneme, 36},  // like, bell
+      {"R", "ɹ", "r\\", 99, PhonemeClass::Phoneme, 37}, // red, car
+      {"W", "w", "w", 116, PhonemeClass::Phoneme, 38},   // we, away
+      {"Y", "j", "j", 87, PhonemeClass::Phoneme, 39},   // yes, you
 
       // Nasals (medium: 90-120ms)
-      {"M", "m", "m", 100, PhonemeClass::Phoneme, 40},  // man, home
-      {"N", "n", "n", 90, PhonemeClass::Phoneme, 41},   // no, pen
-      {"NG", "ŋ", "N", 110, PhonemeClass::Phoneme, 42}, // sing, ring
+      {"M", "m", "m", 110, PhonemeClass::Phoneme, 40},  // man, home
+      {"N", "n", "n", 87, PhonemeClass::Phoneme, 41},   // no, pen
+      {"NG", "ŋ", "N", 104, PhonemeClass::Phoneme, 42}, // sing, ring
 
       // ============ International / IPA extension (43-120) ============
       // See the Phone enum's own comment above this range for scope and

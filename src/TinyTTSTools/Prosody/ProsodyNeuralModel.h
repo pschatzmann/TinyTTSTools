@@ -60,6 +60,20 @@
  * and setup/prosody-en/README.md's "Currently shipped model" section for
  * the full diagnostic history.
  *
+ * Pitch contour (applied to every phoneme, unlike duration/voicing) has
+ * its own real defect, fixed differently: each phoneme's
+ * f0Start/Mid/EndRatio is predicted independently (one regression-head
+ * output per position, no term tying position i's f0EndRatio to position
+ * i+1's f0StartRatio), which produced real audible discontinuities at
+ * phoneme boundaries -- up to a 23% instantaneous jump, confirmed via
+ * listening test as adjacent vowels not connecting smoothly in pitch
+ * ("the vowels have different frequencies"). Unlike duration/voicing,
+ * this didn't need narrowing to vowels only or any retraining -- predict()
+ * runs a cheap, guaranteed-correct post-process continuity pass after the
+ * raw predictions (averaging each boundary and assigning that shared
+ * value to both sides), rather than relying on a training-time loss term
+ * to merely encourage continuity statistically.
+ *
  * Normalized to f0StartRatio/MidRatio/EndRatio multipliers so the model
  * stays voice-independent -- see setup/prosody-en/README.md. Exported the
  * same way as G2PNeuralModel: the two GRU-direction weight matrix pairs
@@ -223,6 +237,37 @@ class ProsodyNeuralModel : public ProsodyModelBase {
           p.speed = kLongSpeed;
         }
       }
+    }
+
+    // Pitch-contour continuity pass: each phoneme's f0Start/Mid/EndRatio
+    // is predicted independently (one shot from the regression head, no
+    // constraint tying position i's end to position i+1's start) --
+    // audited real predictions and found boundary jumps up to ~0.23 (a
+    // 23% instantaneous pitch change) between adjacent phonemes,
+    // confirmed via listening test as an audible pitch glitch ("the
+    // vowels have different frequencies" that don't connect smoothly,
+    // rather than one continuous contour). Real intonation contours are
+    // continuous -- there's no physical mechanism for the voice's pitch
+    // to jump discontinuously between two adjacent sounds absent an
+    // actual glottal reset (a genuine pause/new phrase, which SP/SIL
+    // already represent as separate tokens). Average each boundary and
+    // assign the SAME value to both sides, turning the whole sequence's
+    // contour into one continuous piecewise-linear curve while leaving
+    // each phoneme's own interior (MidRatio) shape alone. Deliberately
+    // not fixed by retraining with a continuity loss term instead: this
+    // is a cheap, guaranteed-correct post-process, whereas a loss-term
+    // fix only encourages continuity statistically and would still need
+    // this kind of hard guarantee on top for an embedded synthesizer.
+    for (int i = 0; i + 1 < n; i++) {
+      // Skip a boundary touching an unrecognized phoneme -- its slot was
+      // left at PhonemeSynthesisParams{}'s default (f0*Ratio == 1.0), not
+      // a real prediction, so averaging into it would pull a genuine
+      // neighbor's contour toward an arbitrary default instead of
+      // smoothing two real predictions together.
+      if (idx[i] == kUnk || idx[i + 1] == kUnk) continue;
+      float avg = (out[i].f0EndRatio + out[i + 1].f0StartRatio) * 0.5f;
+      out[i].f0EndRatio = avg;
+      out[i + 1].f0StartRatio = avg;
     }
     return out;
   }

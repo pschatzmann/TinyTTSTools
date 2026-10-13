@@ -39,3 +39,4 @@ setup/prosody-en/train.tsv
 setup/prosody-en/val.tsv
 setup/prosody-en/prosody_model.pt
 setup/prosody-en/prosody_model.bin
+setup/audio/from-tinytts/model/

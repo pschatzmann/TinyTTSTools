@@ -1,0 +1,6618 @@
+{
+ "sample_rate": 44100,
+ "hop": 512,
+ "source": "unit_model",
+ "space": "z",
+ "loss": "mse",
+ "durations": "learned",
+ "duration_ms": {
+  "AA": 133.51473999023438,
+  "AE": 127.70974731445312,
+  "AH": 116.09976959228516,
+  "AH0": 104.48979949951172,
+  "AO": 133.51473999023438,
+  "AW": 168.34466552734375,
+  "AY": 174.149658203125,
+  "EH": 110.29478454589844,
+  "ER": 150.92970275878906,
+  "ER0": 145.1247100830078,
+  "EY": 162.53968811035156,
+  "IH": 110.29478454589844,
+  "IY": 133.51473999023438,
+  "OW": 168.34466552734375,
+  "OY": 162.53968811035156,
+  "UH": 98.68480682373047,
+  "UW": 121.9047622680664,
+  "B": 98.68480682373047,
+  "CH": 156.7346954345703,
+  "D": 87.0748291015625,
+  "DH": 87.0748291015625,
+  "F": 127.70974731445312,
+  "G": 104.48979949951172,
+  "HH": 127.70974731445312,
+  "JH": 145.1247100830078,
+  "K": 116.09976959228516,
+  "L": 104.48979949951172,
+  "M": 110.29478454589844,
+  "N": 87.0748291015625,
+  "NG": 104.48979949951172,
+  "P": 110.29478454589844,
+  "R": 98.68480682373047,
+  "S": 127.70974731445312,
+  "SH": 168.34466552734375,
+  "T": 98.68480682373047,
+  "TH": 124.8072509765625,
+  "V": 98.68480682373047,
+  "W": 116.09976959228516,
+  "Y": 87.0748291015625,
+  "Z": 139.31973266601562,
+  "ZH": 139.31973266601562
+ },
+ "gain": 0.935512723037232,
+ "units": {
+  "phonemes/AA": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 131.2
+  },
+  "phonemes/AE": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 124.4
+  },
+  "phonemes/AH": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 115.9
+  },
+  "phonemes/AO": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.2
+  },
+  "phonemes/AW": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 168.4
+  },
+  "phonemes/AY": {
+   "expected_ms": 174.149658203125,
+   "actual_ms": 173.1
+  },
+  "phonemes/EH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.3
+  },
+  "phonemes/ER": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.4
+  },
+  "phonemes/EY": {
+   "expected_ms": 162.53968811035156,
+   "actual_ms": 160.8
+  },
+  "phonemes/IH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 113.9
+  },
+  "phonemes/IY": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.7
+  },
+  "phonemes/OW": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 168.9
+  },
+  "phonemes/OY": {
+   "expected_ms": 162.53968811035156,
+   "actual_ms": 164.8
+  },
+  "phonemes/UH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 101.2
+  },
+  "phonemes/UW": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 120.7
+  },
+  "phonemes/AH0": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 102.3
+  },
+  "phonemes/ER0": {
+   "expected_ms": 145.1247100830078,
+   "actual_ms": 146.4
+  },
+  "phonemes/B": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.2
+  },
+  "phonemes/CH": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 155.9
+  },
+  "phonemes/D": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 89.3
+  },
+  "phonemes/DH": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 85.0
+  },
+  "phonemes/F": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.3
+  },
+  "phonemes/G": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 105.7
+  },
+  "phonemes/HH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 124.9
+  },
+  "phonemes/JH": {
+   "expected_ms": 145.1247100830078,
+   "actual_ms": 145.0
+  },
+  "phonemes/K": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 116.1
+  },
+  "phonemes/L": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 102.9
+  },
+  "phonemes/M": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.9
+  },
+  "phonemes/N": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 89.0
+  },
+  "phonemes/NG": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 102.7
+  },
+  "phonemes/P": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.9
+  },
+  "phonemes/R": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.4
+  },
+  "phonemes/S": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 126.2
+  },
+  "phonemes/SH": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 166.3
+  },
+  "phonemes/T": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.7
+  },
+  "phonemes/TH": {
+   "expected_ms": 124.8072509765625,
+   "actual_ms": 124.6
+  },
+  "phonemes/V": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.4
+  },
+  "phonemes/W": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 115.6
+  },
+  "phonemes/Y": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 86.3
+  },
+  "phonemes/Z": {
+   "expected_ms": 139.31973266601562,
+   "actual_ms": 137.9
+  },
+  "phonemes/ZH": {
+   "expected_ms": 139.31973266601562,
+   "actual_ms": 140.4
+  },
+  "diphones/SIL_SIL": {
+   "expected_ms": 100,
+   "actual_ms": 100.0
+  },
+  "diphones/SIL_AA": {
+   "expected_ms": 116.75736999511719,
+   "actual_ms": 118.5
+  },
+  "diphones/SIL_AE": {
+   "expected_ms": 113.85487365722656,
+   "actual_ms": 114.3
+  },
+  "diphones/SIL_AH": {
+   "expected_ms": 108.04988479614258,
+   "actual_ms": 107.5
+  },
+  "diphones/SIL_AO": {
+   "expected_ms": 116.75736999511719,
+   "actual_ms": 118.9
+  },
+  "diphones/SIL_AW": {
+   "expected_ms": 134.17233276367188,
+   "actual_ms": 136.3
+  },
+  "diphones/SIL_AY": {
+   "expected_ms": 137.0748291015625,
+   "actual_ms": 137.6
+  },
+  "diphones/SIL_EH": {
+   "expected_ms": 105.14739227294922,
+   "actual_ms": 104.7
+  },
+  "diphones/SIL_ER": {
+   "expected_ms": 125.46485137939453,
+   "actual_ms": 124.9
+  },
+  "diphones/SIL_EY": {
+   "expected_ms": 131.26984405517578,
+   "actual_ms": 131.1
+  },
+  "diphones/SIL_IH": {
+   "expected_ms": 105.14739227294922,
+   "actual_ms": 103.4
+  },
+  "diphones/SIL_IY": {
+   "expected_ms": 116.75736999511719,
+   "actual_ms": 116.9
+  },
+  "diphones/SIL_OW": {
+   "expected_ms": 134.17233276367188,
+   "actual_ms": 133.8
+  },
+  "diphones/SIL_OY": {
+   "expected_ms": 131.26984405517578,
+   "actual_ms": 130.0
+  },
+  "diphones/SIL_UH": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 101.0
+  },
+  "diphones/SIL_UW": {
+   "expected_ms": 110.9523811340332,
+   "actual_ms": 107.4
+  },
+  "diphones/SIL_B": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 99.3
+  },
+  "diphones/SIL_CH": {
+   "expected_ms": 128.36734771728516,
+   "actual_ms": 128.4
+  },
+  "diphones/SIL_D": {
+   "expected_ms": 93.53741455078125,
+   "actual_ms": 95.2
+  },
+  "diphones/SIL_DH": {
+   "expected_ms": 93.53741455078125,
+   "actual_ms": 94.0
+  },
+  "diphones/SIL_F": {
+   "expected_ms": 113.85487365722656,
+   "actual_ms": 116.7
+  },
+  "diphones/SIL_G": {
+   "expected_ms": 102.24489974975586,
+   "actual_ms": 103.6
+  },
+  "diphones/SIL_HH": {
+   "expected_ms": 113.85487365722656,
+   "actual_ms": 112.2
+  },
+  "diphones/SIL_JH": {
+   "expected_ms": 122.5623550415039,
+   "actual_ms": 122.4
+  },
+  "diphones/SIL_K": {
+   "expected_ms": 108.04988479614258,
+   "actual_ms": 108.0
+  },
+  "diphones/SIL_L": {
+   "expected_ms": 102.24489974975586,
+   "actual_ms": 102.4
+  },
+  "diphones/SIL_M": {
+   "expected_ms": 105.14739227294922,
+   "actual_ms": 107.0
+  },
+  "diphones/SIL_N": {
+   "expected_ms": 93.53741455078125,
+   "actual_ms": 90.8
+  },
+  "diphones/SIL_NG": {
+   "expected_ms": 102.24489974975586,
+   "actual_ms": 102.9
+  },
+  "diphones/SIL_P": {
+   "expected_ms": 105.14739227294922,
+   "actual_ms": 105.1
+  },
+  "diphones/SIL_R": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 99.6
+  },
+  "diphones/SIL_S": {
+   "expected_ms": 113.85487365722656,
+   "actual_ms": 113.9
+  },
+  "diphones/SIL_SH": {
+   "expected_ms": 134.17233276367188,
+   "actual_ms": 134.1
+  },
+  "diphones/SIL_T": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 99.3
+  },
+  "diphones/SIL_TH": {
+   "expected_ms": 112.40362548828125,
+   "actual_ms": 112.4
+  },
+  "diphones/SIL_V": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 100.5
+  },
+  "diphones/SIL_W": {
+   "expected_ms": 108.04988479614258,
+   "actual_ms": 108.0
+  },
+  "diphones/SIL_Y": {
+   "expected_ms": 93.53741455078125,
+   "actual_ms": 94.9
+  },
+  "diphones/SIL_Z": {
+   "expected_ms": 119.65986633300781,
+   "actual_ms": 119.7
+  },
+  "diphones/SIL_ZH": {
+   "expected_ms": 119.65986633300781,
+   "actual_ms": 119.7
+  },
+  "diphones/AA_SIL": {
+   "expected_ms": 116.75736999511719,
+   "actual_ms": 116.2
+  },
+  "diphones/AA_AA": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 132.7
+  },
+  "diphones/AA_AE": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.2
+  },
+  "diphones/AA_AH": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.8
+  },
+  "diphones/AA_AO": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 132.3
+  },
+  "diphones/AA_AW": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.4
+  },
+  "diphones/AA_AY": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 154.3
+  },
+  "diphones/AA_EH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 120.9
+  },
+  "diphones/AA_ER": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 141.9
+  },
+  "diphones/AA_EY": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 151.1
+  },
+  "diphones/AA_IH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.1
+  },
+  "diphones/AA_IY": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 132.2
+  },
+  "diphones/AA_OW": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 152.1
+  },
+  "diphones/AA_OY": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 148.7
+  },
+  "diphones/AA_UH": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.2
+  },
+  "diphones/AA_UW": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.5
+  },
+  "diphones/AA_B": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.6
+  },
+  "diphones/AA_CH": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 147.0
+  },
+  "diphones/AA_D": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.8
+  },
+  "diphones/AA_DH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 112.8
+  },
+  "diphones/AA_F": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.8
+  },
+  "diphones/AA_G": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.5
+  },
+  "diphones/AA_HH": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 132.0
+  },
+  "diphones/AA_JH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.8
+  },
+  "diphones/AA_K": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.4
+  },
+  "diphones/AA_L": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.7
+  },
+  "diphones/AA_M": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 120.7
+  },
+  "diphones/AA_N": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 107.3
+  },
+  "diphones/AA_NG": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 120.7
+  },
+  "diphones/AA_P": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 123.9
+  },
+  "diphones/AA_R": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 114.5
+  },
+  "diphones/AA_S": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 129.3
+  },
+  "diphones/AA_SH": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 151.6
+  },
+  "diphones/AA_T": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.0
+  },
+  "diphones/AA_TH": {
+   "expected_ms": 129.16099548339844,
+   "actual_ms": 129.0
+  },
+  "diphones/AA_V": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.0
+  },
+  "diphones/AA_W": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 126.6
+  },
+  "diphones/AA_Y": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.0
+  },
+  "diphones/AA_Z": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 136.3
+  },
+  "diphones/AA_ZH": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 136.3
+  },
+  "diphones/AE_SIL": {
+   "expected_ms": 113.85487365722656,
+   "actual_ms": 115.4
+  },
+  "diphones/AE_AA": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.7
+  },
+  "diphones/AE_AE": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 126.7
+  },
+  "diphones/AE_AH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.1
+  },
+  "diphones/AE_AO": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.2
+  },
+  "diphones/AE_AW": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 147.4
+  },
+  "diphones/AE_AY": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 152.1
+  },
+  "diphones/AE_EH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.4
+  },
+  "diphones/AE_ER": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.0
+  },
+  "diphones/AE_EY": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.0
+  },
+  "diphones/AE_IH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 118.8
+  },
+  "diphones/AE_IY": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.3
+  },
+  "diphones/AE_OW": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.4
+  },
+  "diphones/AE_OY": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.1
+  },
+  "diphones/AE_UH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.6
+  },
+  "diphones/AE_UW": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.3
+  },
+  "diphones/AE_B": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.9
+  },
+  "diphones/AE_CH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 143.1
+  },
+  "diphones/AE_D": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 105.4
+  },
+  "diphones/AE_DH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.7
+  },
+  "diphones/AE_F": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.2
+  },
+  "diphones/AE_G": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.3
+  },
+  "diphones/AE_HH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.7
+  },
+  "diphones/AE_JH": {
+   "expected_ms": 136.41722869873047,
+   "actual_ms": 136.2
+  },
+  "diphones/AE_K": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.9
+  },
+  "diphones/AE_L": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.3
+  },
+  "diphones/AE_M": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.9
+  },
+  "diphones/AE_N": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.1
+  },
+  "diphones/AE_NG": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.8
+  },
+  "diphones/AE_P": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.6
+  },
+  "diphones/AE_R": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.8
+  },
+  "diphones/AE_S": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.2
+  },
+  "diphones/AE_SH": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 147.3
+  },
+  "diphones/AE_T": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 115.2
+  },
+  "diphones/AE_TH": {
+   "expected_ms": 126.25849914550781,
+   "actual_ms": 127.0
+  },
+  "diphones/AE_V": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.5
+  },
+  "diphones/AE_W": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.6
+  },
+  "diphones/AE_Y": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.3
+  },
+  "diphones/AE_Z": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.8
+  },
+  "diphones/AE_ZH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/AH_SIL": {
+   "expected_ms": 108.04988479614258,
+   "actual_ms": 109.0
+  },
+  "diphones/AH_AA": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.6
+  },
+  "diphones/AH_AE": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 120.2
+  },
+  "diphones/AH_AH": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 119.1
+  },
+  "diphones/AH_AO": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.0
+  },
+  "diphones/AH_AW": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 143.6
+  },
+  "diphones/AH_AY": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 146.0
+  },
+  "diphones/AH_EH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.9
+  },
+  "diphones/AH_ER": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 132.7
+  },
+  "diphones/AH_EY": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 137.8
+  },
+  "diphones/AH_IH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.3
+  },
+  "diphones/AH_IY": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.4
+  },
+  "diphones/AH_OW": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 143.2
+  },
+  "diphones/AH_OY": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 139.5
+  },
+  "diphones/AH_UH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.8
+  },
+  "diphones/AH_UW": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 118.5
+  },
+  "diphones/AH_B": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.0
+  },
+  "diphones/AH_CH": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.1
+  },
+  "diphones/AH_D": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 101.3
+  },
+  "diphones/AH_DH": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 101.5
+  },
+  "diphones/AH_F": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.6
+  },
+  "diphones/AH_G": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.8
+  },
+  "diphones/AH_HH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.9
+  },
+  "diphones/AH_JH": {
+   "expected_ms": 130.61223983764648,
+   "actual_ms": 131.5
+  },
+  "diphones/AH_K": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 116.9
+  },
+  "diphones/AH_L": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.6
+  },
+  "diphones/AH_M": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.8
+  },
+  "diphones/AH_N": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 101.0
+  },
+  "diphones/AH_NG": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 106.0
+  },
+  "diphones/AH_P": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.7
+  },
+  "diphones/AH_R": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.9
+  },
+  "diphones/AH_S": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.2
+  },
+  "diphones/AH_SH": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 143.3
+  },
+  "diphones/AH_T": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.8
+  },
+  "diphones/AH_TH": {
+   "expected_ms": 120.45351028442383,
+   "actual_ms": 120.7
+  },
+  "diphones/AH_V": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 109.6
+  },
+  "diphones/AH_W": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 115.3
+  },
+  "diphones/AH_Y": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 102.1
+  },
+  "diphones/AH_Z": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.3
+  },
+  "diphones/AH_ZH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 128.2
+  },
+  "diphones/AO_SIL": {
+   "expected_ms": 116.75736999511719,
+   "actual_ms": 115.8
+  },
+  "diphones/AO_AA": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 132.2
+  },
+  "diphones/AO_AE": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.5
+  },
+  "diphones/AO_AH": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.8
+  },
+  "diphones/AO_AO": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.2
+  },
+  "diphones/AO_AW": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 152.8
+  },
+  "diphones/AO_AY": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 152.4
+  },
+  "diphones/AO_EH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.7
+  },
+  "diphones/AO_ER": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.2
+  },
+  "diphones/AO_EY": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 147.1
+  },
+  "diphones/AO_IH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 122.2
+  },
+  "diphones/AO_IY": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.2
+  },
+  "diphones/AO_OW": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 152.2
+  },
+  "diphones/AO_OY": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 149.4
+  },
+  "diphones/AO_UH": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.4
+  },
+  "diphones/AO_UW": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 128.8
+  },
+  "diphones/AO_B": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.8
+  },
+  "diphones/AO_CH": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.8
+  },
+  "diphones/AO_D": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.1
+  },
+  "diphones/AO_DH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.8
+  },
+  "diphones/AO_F": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.5
+  },
+  "diphones/AO_G": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.0
+  },
+  "diphones/AO_HH": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.5
+  },
+  "diphones/AO_JH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.2
+  },
+  "diphones/AO_K": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.2
+  },
+  "diphones/AO_L": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.6
+  },
+  "diphones/AO_M": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 118.4
+  },
+  "diphones/AO_N": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.8
+  },
+  "diphones/AO_NG": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.6
+  },
+  "diphones/AO_P": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.6
+  },
+  "diphones/AO_R": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 114.3
+  },
+  "diphones/AO_S": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.2
+  },
+  "diphones/AO_SH": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.4
+  },
+  "diphones/AO_T": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.3
+  },
+  "diphones/AO_TH": {
+   "expected_ms": 129.16099548339844,
+   "actual_ms": 127.9
+  },
+  "diphones/AO_V": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.0
+  },
+  "diphones/AO_W": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 123.9
+  },
+  "diphones/AO_Y": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.1
+  },
+  "diphones/AO_Z": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 136.7
+  },
+  "diphones/AO_ZH": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 134.9
+  },
+  "diphones/AW_SIL": {
+   "expected_ms": 134.17233276367188,
+   "actual_ms": 135.2
+  },
+  "diphones/AW_AA": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 151.0
+  },
+  "diphones/AW_AE": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 147.1
+  },
+  "diphones/AW_AH": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 144.5
+  },
+  "diphones/AW_AO": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.2
+  },
+  "diphones/AW_AW": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 169.1
+  },
+  "diphones/AW_AY": {
+   "expected_ms": 171.24716186523438,
+   "actual_ms": 172.8
+  },
+  "diphones/AW_EH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.2
+  },
+  "diphones/AW_ER": {
+   "expected_ms": 159.6371841430664,
+   "actual_ms": 160.1
+  },
+  "diphones/AW_EY": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 163.2
+  },
+  "diphones/AW_IH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 137.4
+  },
+  "diphones/AW_IY": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 150.3
+  },
+  "diphones/AW_OW": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 167.4
+  },
+  "diphones/AW_OY": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 163.8
+  },
+  "diphones/AW_UH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.2
+  },
+  "diphones/AW_UW": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 147.2
+  },
+  "diphones/AW_B": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 129.2
+  },
+  "diphones/AW_CH": {
+   "expected_ms": 162.53968048095703,
+   "actual_ms": 161.1
+  },
+  "diphones/AW_D": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.8
+  },
+  "diphones/AW_DH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.4
+  },
+  "diphones/AW_F": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.9
+  },
+  "diphones/AW_G": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 139.6
+  },
+  "diphones/AW_HH": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 149.7
+  },
+  "diphones/AW_JH": {
+   "expected_ms": 156.73468780517578,
+   "actual_ms": 158.1
+  },
+  "diphones/AW_K": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 144.0
+  },
+  "diphones/AW_L": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.4
+  },
+  "diphones/AW_M": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 137.5
+  },
+  "diphones/AW_N": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 125.7
+  },
+  "diphones/AW_NG": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 138.1
+  },
+  "diphones/AW_P": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 137.3
+  },
+  "diphones/AW_R": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 135.0
+  },
+  "diphones/AW_S": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 149.0
+  },
+  "diphones/AW_SH": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 170.1
+  },
+  "diphones/AW_T": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.7
+  },
+  "diphones/AW_TH": {
+   "expected_ms": 146.57595825195312,
+   "actual_ms": 146.6
+  },
+  "diphones/AW_V": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 133.8
+  },
+  "diphones/AW_W": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 141.7
+  },
+  "diphones/AW_Y": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.8
+  },
+  "diphones/AW_Z": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 151.7
+  },
+  "diphones/AW_ZH": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.4
+  },
+  "diphones/AY_SIL": {
+   "expected_ms": 137.0748291015625,
+   "actual_ms": 137.2
+  },
+  "diphones/AY_AA": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 154.2
+  },
+  "diphones/AY_AE": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 150.2
+  },
+  "diphones/AY_AH": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 144.1
+  },
+  "diphones/AY_AO": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 154.6
+  },
+  "diphones/AY_AW": {
+   "expected_ms": 171.24716186523438,
+   "actual_ms": 172.0
+  },
+  "diphones/AY_AY": {
+   "expected_ms": 174.149658203125,
+   "actual_ms": 176.0
+  },
+  "diphones/AY_EH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 143.1
+  },
+  "diphones/AY_ER": {
+   "expected_ms": 162.53968048095703,
+   "actual_ms": 161.8
+  },
+  "diphones/AY_EY": {
+   "expected_ms": 168.34467315673828,
+   "actual_ms": 168.5
+  },
+  "diphones/AY_IH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.8
+  },
+  "diphones/AY_IY": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 154.5
+  },
+  "diphones/AY_OW": {
+   "expected_ms": 171.24716186523438,
+   "actual_ms": 171.4
+  },
+  "diphones/AY_OY": {
+   "expected_ms": 168.34467315673828,
+   "actual_ms": 167.5
+  },
+  "diphones/AY_UH": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.7
+  },
+  "diphones/AY_UW": {
+   "expected_ms": 148.0272102355957,
+   "actual_ms": 146.1
+  },
+  "diphones/AY_B": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 134.9
+  },
+  "diphones/AY_CH": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 167.1
+  },
+  "diphones/AY_D": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.5
+  },
+  "diphones/AY_DH": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 127.8
+  },
+  "diphones/AY_F": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.3
+  },
+  "diphones/AY_G": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 138.6
+  },
+  "diphones/AY_HH": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 150.3
+  },
+  "diphones/AY_JH": {
+   "expected_ms": 159.6371841430664,
+   "actual_ms": 159.2
+  },
+  "diphones/AY_K": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 146.7
+  },
+  "diphones/AY_L": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 140.9
+  },
+  "diphones/AY_M": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.3
+  },
+  "diphones/AY_N": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 132.0
+  },
+  "diphones/AY_NG": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 140.1
+  },
+  "diphones/AY_P": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 141.5
+  },
+  "diphones/AY_R": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.8
+  },
+  "diphones/AY_S": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.2
+  },
+  "diphones/AY_SH": {
+   "expected_ms": 171.24716186523438,
+   "actual_ms": 172.3
+  },
+  "diphones/AY_T": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 135.3
+  },
+  "diphones/AY_TH": {
+   "expected_ms": 149.47845458984375,
+   "actual_ms": 150.4
+  },
+  "diphones/AY_V": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 137.6
+  },
+  "diphones/AY_W": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 148.5
+  },
+  "diphones/AY_Y": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 129.4
+  },
+  "diphones/AY_Z": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 154.3
+  },
+  "diphones/AY_ZH": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 156.7
+  },
+  "diphones/EH_SIL": {
+   "expected_ms": 105.14739227294922,
+   "actual_ms": 105.2
+  },
+  "diphones/EH_AA": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.0
+  },
+  "diphones/EH_AE": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 118.7
+  },
+  "diphones/EH_AH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.5
+  },
+  "diphones/EH_AO": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 119.7
+  },
+  "diphones/EH_AW": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 138.3
+  },
+  "diphones/EH_AY": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.4
+  },
+  "diphones/EH_EH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.0
+  },
+  "diphones/EH_ER": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.0
+  },
+  "diphones/EH_EY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 138.2
+  },
+  "diphones/EH_IH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.7
+  },
+  "diphones/EH_IY": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 122.2
+  },
+  "diphones/EH_OW": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.6
+  },
+  "diphones/EH_OY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 138.4
+  },
+  "diphones/EH_UH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 105.0
+  },
+  "diphones/EH_UW": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.5
+  },
+  "diphones/EH_B": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.1
+  },
+  "diphones/EH_CH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.3
+  },
+  "diphones/EH_D": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.1
+  },
+  "diphones/EH_DH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.4
+  },
+  "diphones/EH_F": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.6
+  },
+  "diphones/EH_G": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 107.9
+  },
+  "diphones/EH_HH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.8
+  },
+  "diphones/EH_JH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 129.0
+  },
+  "diphones/EH_K": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.3
+  },
+  "diphones/EH_L": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 107.8
+  },
+  "diphones/EH_M": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.3
+  },
+  "diphones/EH_N": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 96.2
+  },
+  "diphones/EH_NG": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 108.5
+  },
+  "diphones/EH_P": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 112.3
+  },
+  "diphones/EH_R": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 102.9
+  },
+  "diphones/EH_S": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 117.6
+  },
+  "diphones/EH_SH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 138.4
+  },
+  "diphones/EH_T": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 103.4
+  },
+  "diphones/EH_TH": {
+   "expected_ms": 117.55101776123047,
+   "actual_ms": 116.2
+  },
+  "diphones/EH_V": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.9
+  },
+  "diphones/EH_W": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.7
+  },
+  "diphones/EH_Y": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.8
+  },
+  "diphones/EH_Z": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.4
+  },
+  "diphones/EH_ZH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 122.8
+  },
+  "diphones/ER_SIL": {
+   "expected_ms": 125.46485137939453,
+   "actual_ms": 124.9
+  },
+  "diphones/ER_AA": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 144.7
+  },
+  "diphones/ER_AE": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 138.5
+  },
+  "diphones/ER_AH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.7
+  },
+  "diphones/ER_AO": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.6
+  },
+  "diphones/ER_AW": {
+   "expected_ms": 159.6371841430664,
+   "actual_ms": 160.2
+  },
+  "diphones/ER_AY": {
+   "expected_ms": 162.53968048095703,
+   "actual_ms": 163.3
+  },
+  "diphones/ER_EH": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.5
+  },
+  "diphones/ER_ER": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 150.8
+  },
+  "diphones/ER_EY": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 154.9
+  },
+  "diphones/ER_IH": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.7
+  },
+  "diphones/ER_IY": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 141.2
+  },
+  "diphones/ER_OW": {
+   "expected_ms": 159.6371841430664,
+   "actual_ms": 162.0
+  },
+  "diphones/ER_OY": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 157.4
+  },
+  "diphones/ER_UH": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.4
+  },
+  "diphones/ER_UW": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 137.0
+  },
+  "diphones/ER_B": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.8
+  },
+  "diphones/ER_CH": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 155.1
+  },
+  "diphones/ER_D": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.1
+  },
+  "diphones/ER_DH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 117.9
+  },
+  "diphones/ER_F": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.7
+  },
+  "diphones/ER_G": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.7
+  },
+  "diphones/ER_HH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 138.8
+  },
+  "diphones/ER_JH": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 147.6
+  },
+  "diphones/ER_K": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 132.6
+  },
+  "diphones/ER_L": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 128.2
+  },
+  "diphones/ER_M": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.8
+  },
+  "diphones/ER_N": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.0
+  },
+  "diphones/ER_NG": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.2
+  },
+  "diphones/ER_P": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 128.9
+  },
+  "diphones/ER_R": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 123.9
+  },
+  "diphones/ER_S": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.7
+  },
+  "diphones/ER_SH": {
+   "expected_ms": 159.6371841430664,
+   "actual_ms": 159.5
+  },
+  "diphones/ER_T": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.8
+  },
+  "diphones/ER_TH": {
+   "expected_ms": 137.86847686767578,
+   "actual_ms": 139.4
+  },
+  "diphones/ER_V": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.8
+  },
+  "diphones/ER_W": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 135.2
+  },
+  "diphones/ER_Y": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 116.8
+  },
+  "diphones/ER_Z": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.3
+  },
+  "diphones/ER_ZH": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.6
+  },
+  "diphones/EY_SIL": {
+   "expected_ms": 131.26984405517578,
+   "actual_ms": 130.8
+  },
+  "diphones/EY_AA": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 148.9
+  },
+  "diphones/EY_AE": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.3
+  },
+  "diphones/EY_AH": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 139.7
+  },
+  "diphones/EY_AO": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 147.2
+  },
+  "diphones/EY_AW": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 165.4
+  },
+  "diphones/EY_AY": {
+   "expected_ms": 168.34467315673828,
+   "actual_ms": 169.2
+  },
+  "diphones/EY_EH": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.1
+  },
+  "diphones/EY_ER": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 157.2
+  },
+  "diphones/EY_EY": {
+   "expected_ms": 162.53968811035156,
+   "actual_ms": 160.8
+  },
+  "diphones/EY_IH": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.0
+  },
+  "diphones/EY_IY": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 148.3
+  },
+  "diphones/EY_OW": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 164.8
+  },
+  "diphones/EY_OY": {
+   "expected_ms": 162.53968811035156,
+   "actual_ms": 163.5
+  },
+  "diphones/EY_UH": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 131.0
+  },
+  "diphones/EY_UW": {
+   "expected_ms": 142.22222518920898,
+   "actual_ms": 141.9
+  },
+  "diphones/EY_B": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.9
+  },
+  "diphones/EY_CH": {
+   "expected_ms": 159.63719177246094,
+   "actual_ms": 158.7
+  },
+  "diphones/EY_D": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 122.9
+  },
+  "diphones/EY_DH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 123.3
+  },
+  "diphones/EY_F": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.1
+  },
+  "diphones/EY_G": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 133.6
+  },
+  "diphones/EY_HH": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.4
+  },
+  "diphones/EY_JH": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 154.7
+  },
+  "diphones/EY_K": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 138.3
+  },
+  "diphones/EY_L": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 134.9
+  },
+  "diphones/EY_M": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.4
+  },
+  "diphones/EY_N": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 125.5
+  },
+  "diphones/EY_NG": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 132.7
+  },
+  "diphones/EY_P": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.7
+  },
+  "diphones/EY_R": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 129.3
+  },
+  "diphones/EY_S": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.3
+  },
+  "diphones/EY_SH": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 166.8
+  },
+  "diphones/EY_T": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 128.8
+  },
+  "diphones/EY_TH": {
+   "expected_ms": 143.67346954345703,
+   "actual_ms": 142.6
+  },
+  "diphones/EY_V": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 129.4
+  },
+  "diphones/EY_W": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 140.7
+  },
+  "diphones/EY_Y": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 123.6
+  },
+  "diphones/EY_Z": {
+   "expected_ms": 150.9297103881836,
+   "actual_ms": 150.2
+  },
+  "diphones/EY_ZH": {
+   "expected_ms": 150.9297103881836,
+   "actual_ms": 151.1
+  },
+  "diphones/IH_SIL": {
+   "expected_ms": 105.14739227294922,
+   "actual_ms": 105.5
+  },
+  "diphones/IH_AA": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.3
+  },
+  "diphones/IH_AE": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.0
+  },
+  "diphones/IH_AH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.6
+  },
+  "diphones/IH_AO": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.4
+  },
+  "diphones/IH_AW": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 138.5
+  },
+  "diphones/IH_AY": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 146.5
+  },
+  "diphones/IH_EH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.5
+  },
+  "diphones/IH_ER": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.2
+  },
+  "diphones/IH_EY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 138.1
+  },
+  "diphones/IH_IH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 108.3
+  },
+  "diphones/IH_IY": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.9
+  },
+  "diphones/IH_OW": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 141.8
+  },
+  "diphones/IH_OY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.3
+  },
+  "diphones/IH_UH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.6
+  },
+  "diphones/IH_UW": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.1
+  },
+  "diphones/IH_B": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 105.8
+  },
+  "diphones/IH_CH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.1
+  },
+  "diphones/IH_D": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.4
+  },
+  "diphones/IH_DH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.5
+  },
+  "diphones/IH_F": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.3
+  },
+  "diphones/IH_G": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 106.3
+  },
+  "diphones/IH_HH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.1
+  },
+  "diphones/IH_JH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.1
+  },
+  "diphones/IH_K": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.5
+  },
+  "diphones/IH_L": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 106.4
+  },
+  "diphones/IH_M": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 108.8
+  },
+  "diphones/IH_N": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 96.0
+  },
+  "diphones/IH_NG": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 108.5
+  },
+  "diphones/IH_P": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.6
+  },
+  "diphones/IH_R": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.5
+  },
+  "diphones/IH_S": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 118.3
+  },
+  "diphones/IH_SH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 138.5
+  },
+  "diphones/IH_T": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 103.8
+  },
+  "diphones/IH_TH": {
+   "expected_ms": 117.55101776123047,
+   "actual_ms": 118.0
+  },
+  "diphones/IH_V": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 105.3
+  },
+  "diphones/IH_W": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.6
+  },
+  "diphones/IH_Y": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 97.9
+  },
+  "diphones/IH_Z": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.3
+  },
+  "diphones/IH_ZH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 125.6
+  },
+  "diphones/IY_SIL": {
+   "expected_ms": 116.75736999511719,
+   "actual_ms": 117.0
+  },
+  "diphones/IY_AA": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/IY_AE": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 133.5
+  },
+  "diphones/IY_AH": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 126.2
+  },
+  "diphones/IY_AO": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 132.2
+  },
+  "diphones/IY_AW": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 151.5
+  },
+  "diphones/IY_AY": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 151.2
+  },
+  "diphones/IY_EH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 123.9
+  },
+  "diphones/IY_ER": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.9
+  },
+  "diphones/IY_EY": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 147.5
+  },
+  "diphones/IY_IH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 118.9
+  },
+  "diphones/IY_IY": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 134.2
+  },
+  "diphones/IY_OW": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 151.3
+  },
+  "diphones/IY_OY": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 147.3
+  },
+  "diphones/IY_UH": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.4
+  },
+  "diphones/IY_UW": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.7
+  },
+  "diphones/IY_B": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.1
+  },
+  "diphones/IY_CH": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.1
+  },
+  "diphones/IY_D": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.3
+  },
+  "diphones/IY_DH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 112.7
+  },
+  "diphones/IY_F": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 132.3
+  },
+  "diphones/IY_G": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.5
+  },
+  "diphones/IY_HH": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 129.5
+  },
+  "diphones/IY_JH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.1
+  },
+  "diphones/IY_K": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 126.8
+  },
+  "diphones/IY_L": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.2
+  },
+  "diphones/IY_M": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 122.3
+  },
+  "diphones/IY_N": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.4
+  },
+  "diphones/IY_NG": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.1
+  },
+  "diphones/IY_P": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 126.1
+  },
+  "diphones/IY_R": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.6
+  },
+  "diphones/IY_S": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.6
+  },
+  "diphones/IY_SH": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 152.7
+  },
+  "diphones/IY_T": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.4
+  },
+  "diphones/IY_TH": {
+   "expected_ms": 129.16099548339844,
+   "actual_ms": 130.7
+  },
+  "diphones/IY_V": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.7
+  },
+  "diphones/IY_W": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.5
+  },
+  "diphones/IY_Y": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 107.8
+  },
+  "diphones/IY_Z": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.6
+  },
+  "diphones/IY_ZH": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 135.5
+  },
+  "diphones/OW_SIL": {
+   "expected_ms": 134.17233276367188,
+   "actual_ms": 134.9
+  },
+  "diphones/OW_AA": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.5
+  },
+  "diphones/OW_AE": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 149.6
+  },
+  "diphones/OW_AH": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 141.8
+  },
+  "diphones/OW_AO": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 152.1
+  },
+  "diphones/OW_AW": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 166.3
+  },
+  "diphones/OW_AY": {
+   "expected_ms": 171.24716186523438,
+   "actual_ms": 170.8
+  },
+  "diphones/OW_EH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 138.0
+  },
+  "diphones/OW_ER": {
+   "expected_ms": 159.6371841430664,
+   "actual_ms": 162.0
+  },
+  "diphones/OW_EY": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 166.4
+  },
+  "diphones/OW_IH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.4
+  },
+  "diphones/OW_IY": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 152.2
+  },
+  "diphones/OW_OW": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 170.4
+  },
+  "diphones/OW_OY": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 166.0
+  },
+  "diphones/OW_UH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 131.1
+  },
+  "diphones/OW_UW": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 145.8
+  },
+  "diphones/OW_B": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.9
+  },
+  "diphones/OW_CH": {
+   "expected_ms": 162.53968048095703,
+   "actual_ms": 162.5
+  },
+  "diphones/OW_D": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 125.1
+  },
+  "diphones/OW_DH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.8
+  },
+  "diphones/OW_F": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.4
+  },
+  "diphones/OW_G": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 137.3
+  },
+  "diphones/OW_HH": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.7
+  },
+  "diphones/OW_JH": {
+   "expected_ms": 156.73468780517578,
+   "actual_ms": 158.0
+  },
+  "diphones/OW_K": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 141.8
+  },
+  "diphones/OW_L": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.8
+  },
+  "diphones/OW_M": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 142.0
+  },
+  "diphones/OW_N": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 125.5
+  },
+  "diphones/OW_NG": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 135.3
+  },
+  "diphones/OW_P": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.7
+  },
+  "diphones/OW_R": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 133.0
+  },
+  "diphones/OW_S": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 147.2
+  },
+  "diphones/OW_SH": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 168.7
+  },
+  "diphones/OW_T": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 132.0
+  },
+  "diphones/OW_TH": {
+   "expected_ms": 146.57595825195312,
+   "actual_ms": 146.0
+  },
+  "diphones/OW_V": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 131.5
+  },
+  "diphones/OW_W": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 141.1
+  },
+  "diphones/OW_Y": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.6
+  },
+  "diphones/OW_Z": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 154.6
+  },
+  "diphones/OW_ZH": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 155.0
+  },
+  "diphones/OY_SIL": {
+   "expected_ms": 131.26984405517578,
+   "actual_ms": 130.4
+  },
+  "diphones/OY_AA": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 148.3
+  },
+  "diphones/OY_AE": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.9
+  },
+  "diphones/OY_AH": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 140.6
+  },
+  "diphones/OY_AO": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 148.2
+  },
+  "diphones/OY_AW": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 166.0
+  },
+  "diphones/OY_AY": {
+   "expected_ms": 168.34467315673828,
+   "actual_ms": 169.0
+  },
+  "diphones/OY_EH": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.6
+  },
+  "diphones/OY_ER": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 154.9
+  },
+  "diphones/OY_EY": {
+   "expected_ms": 162.53968811035156,
+   "actual_ms": 161.9
+  },
+  "diphones/OY_IH": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 136.9
+  },
+  "diphones/OY_IY": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 149.1
+  },
+  "diphones/OY_OW": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 164.6
+  },
+  "diphones/OY_OY": {
+   "expected_ms": 162.53968811035156,
+   "actual_ms": 165.8
+  },
+  "diphones/OY_UH": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 129.9
+  },
+  "diphones/OY_UW": {
+   "expected_ms": 142.22222518920898,
+   "actual_ms": 140.2
+  },
+  "diphones/OY_B": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 127.9
+  },
+  "diphones/OY_CH": {
+   "expected_ms": 159.63719177246094,
+   "actual_ms": 161.2
+  },
+  "diphones/OY_D": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.2
+  },
+  "diphones/OY_DH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 125.4
+  },
+  "diphones/OY_F": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.4
+  },
+  "diphones/OY_G": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 130.4
+  },
+  "diphones/OY_HH": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 146.6
+  },
+  "diphones/OY_JH": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.7
+  },
+  "diphones/OY_K": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 139.5
+  },
+  "diphones/OY_L": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 135.2
+  },
+  "diphones/OY_M": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 134.3
+  },
+  "diphones/OY_N": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 127.3
+  },
+  "diphones/OY_NG": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 134.1
+  },
+  "diphones/OY_P": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.1
+  },
+  "diphones/OY_R": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.9
+  },
+  "diphones/OY_S": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.8
+  },
+  "diphones/OY_SH": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 163.5
+  },
+  "diphones/OY_T": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 131.1
+  },
+  "diphones/OY_TH": {
+   "expected_ms": 143.67346954345703,
+   "actual_ms": 143.2
+  },
+  "diphones/OY_V": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 132.2
+  },
+  "diphones/OY_W": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 138.8
+  },
+  "diphones/OY_Y": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 126.1
+  },
+  "diphones/OY_Z": {
+   "expected_ms": 150.9297103881836,
+   "actual_ms": 149.6
+  },
+  "diphones/OY_ZH": {
+   "expected_ms": 150.9297103881836,
+   "actual_ms": 150.6
+  },
+  "diphones/UH_SIL": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 98.2
+  },
+  "diphones/UH_AA": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.3
+  },
+  "diphones/UH_AE": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 115.0
+  },
+  "diphones/UH_AH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 105.3
+  },
+  "diphones/UH_AO": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.5
+  },
+  "diphones/UH_AW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 133.7
+  },
+  "diphones/UH_AY": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 140.0
+  },
+  "diphones/UH_EH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.4
+  },
+  "diphones/UH_ER": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 123.4
+  },
+  "diphones/UH_EY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 131.9
+  },
+  "diphones/UH_IH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.1
+  },
+  "diphones/UH_IY": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.9
+  },
+  "diphones/UH_OW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 135.6
+  },
+  "diphones/UH_OY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.3
+  },
+  "diphones/UH_UH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 97.7
+  },
+  "diphones/UH_UW": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.2
+  },
+  "diphones/UH_B": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.6
+  },
+  "diphones/UH_CH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.3
+  },
+  "diphones/UH_D": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.1
+  },
+  "diphones/UH_DH": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 91.3
+  },
+  "diphones/UH_F": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 115.0
+  },
+  "diphones/UH_G": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 100.3
+  },
+  "diphones/UH_HH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.4
+  },
+  "diphones/UH_JH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 120.5
+  },
+  "diphones/UH_K": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.3
+  },
+  "diphones/UH_L": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 100.7
+  },
+  "diphones/UH_M": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 105.4
+  },
+  "diphones/UH_N": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.0
+  },
+  "diphones/UH_NG": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 103.7
+  },
+  "diphones/UH_P": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.5
+  },
+  "diphones/UH_R": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 97.4
+  },
+  "diphones/UH_S": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.7
+  },
+  "diphones/UH_SH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.3
+  },
+  "diphones/UH_T": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 97.4
+  },
+  "diphones/UH_TH": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 112.1
+  },
+  "diphones/UH_V": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.5
+  },
+  "diphones/UH_W": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.0
+  },
+  "diphones/UH_Y": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 90.3
+  },
+  "diphones/UH_Z": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 117.5
+  },
+  "diphones/UH_ZH": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 120.0
+  },
+  "diphones/UW_SIL": {
+   "expected_ms": 110.9523811340332,
+   "actual_ms": 109.6
+  },
+  "diphones/UW_AA": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.3
+  },
+  "diphones/UW_AE": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.4
+  },
+  "diphones/UW_AH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 118.0
+  },
+  "diphones/UW_AO": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 129.5
+  },
+  "diphones/UW_AW": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 145.3
+  },
+  "diphones/UW_AY": {
+   "expected_ms": 148.0272102355957,
+   "actual_ms": 149.0
+  },
+  "diphones/UW_EH": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.4
+  },
+  "diphones/UW_ER": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 135.1
+  },
+  "diphones/UW_EY": {
+   "expected_ms": 142.22222518920898,
+   "actual_ms": 142.4
+  },
+  "diphones/UW_IH": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 113.7
+  },
+  "diphones/UW_IY": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 129.3
+  },
+  "diphones/UW_OW": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 146.5
+  },
+  "diphones/UW_OY": {
+   "expected_ms": 142.22222518920898,
+   "actual_ms": 143.3
+  },
+  "diphones/UW_UH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.1
+  },
+  "diphones/UW_UW": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 120.3
+  },
+  "diphones/UW_B": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.4
+  },
+  "diphones/UW_CH": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 138.8
+  },
+  "diphones/UW_D": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 106.0
+  },
+  "diphones/UW_DH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.7
+  },
+  "diphones/UW_F": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.2
+  },
+  "diphones/UW_G": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 114.4
+  },
+  "diphones/UW_HH": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 127.6
+  },
+  "diphones/UW_JH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 133.9
+  },
+  "diphones/UW_K": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.5
+  },
+  "diphones/UW_L": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.0
+  },
+  "diphones/UW_M": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.2
+  },
+  "diphones/UW_N": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 103.1
+  },
+  "diphones/UW_NG": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 115.4
+  },
+  "diphones/UW_P": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 114.5
+  },
+  "diphones/UW_R": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.3
+  },
+  "diphones/UW_S": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.5
+  },
+  "diphones/UW_SH": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 145.1
+  },
+  "diphones/UW_T": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.2
+  },
+  "diphones/UW_TH": {
+   "expected_ms": 123.35600662231445,
+   "actual_ms": 123.8
+  },
+  "diphones/UW_V": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.7
+  },
+  "diphones/UW_W": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.1
+  },
+  "diphones/UW_Y": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 106.3
+  },
+  "diphones/UW_Z": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.5
+  },
+  "diphones/UW_ZH": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.5
+  },
+  "diphones/B_SIL": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 98.9
+  },
+  "diphones/B_AA": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.1
+  },
+  "diphones/B_AE": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.4
+  },
+  "diphones/B_AH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.9
+  },
+  "diphones/B_AO": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.0
+  },
+  "diphones/B_AW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 130.0
+  },
+  "diphones/B_AY": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.2
+  },
+  "diphones/B_EH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 103.3
+  },
+  "diphones/B_ER": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 127.1
+  },
+  "diphones/B_EY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 133.4
+  },
+  "diphones/B_IH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 106.2
+  },
+  "diphones/B_IY": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.9
+  },
+  "diphones/B_OW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 130.6
+  },
+  "diphones/B_OY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.4
+  },
+  "diphones/B_UH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.7
+  },
+  "diphones/B_UW": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.2
+  },
+  "diphones/B_B": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.7
+  },
+  "diphones/B_CH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.0
+  },
+  "diphones/B_D": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 91.5
+  },
+  "diphones/B_DH": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.4
+  },
+  "diphones/B_F": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.3
+  },
+  "diphones/B_G": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 102.8
+  },
+  "diphones/B_HH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.2
+  },
+  "diphones/B_JH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 123.5
+  },
+  "diphones/B_K": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.4
+  },
+  "diphones/B_L": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 101.5
+  },
+  "diphones/B_M": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 106.0
+  },
+  "diphones/B_N": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 97.4
+  },
+  "diphones/B_NG": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 100.4
+  },
+  "diphones/B_P": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 102.2
+  },
+  "diphones/B_R": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 96.5
+  },
+  "diphones/B_S": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.9
+  },
+  "diphones/B_SH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.0
+  },
+  "diphones/B_T": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.8
+  },
+  "diphones/B_TH": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 111.7
+  },
+  "diphones/B_V": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.3
+  },
+  "diphones/B_W": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 110.1
+  },
+  "diphones/B_Y": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.2
+  },
+  "diphones/B_Z": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.0
+  },
+  "diphones/B_ZH": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.8
+  },
+  "diphones/CH_SIL": {
+   "expected_ms": 128.36734771728516,
+   "actual_ms": 127.5
+  },
+  "diphones/CH_AA": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.1
+  },
+  "diphones/CH_AE": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.3
+  },
+  "diphones/CH_AH": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 137.6
+  },
+  "diphones/CH_AO": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.7
+  },
+  "diphones/CH_AW": {
+   "expected_ms": 162.53968048095703,
+   "actual_ms": 162.3
+  },
+  "diphones/CH_AY": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 165.6
+  },
+  "diphones/CH_EH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 132.5
+  },
+  "diphones/CH_ER": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.4
+  },
+  "diphones/CH_EY": {
+   "expected_ms": 159.63719177246094,
+   "actual_ms": 160.4
+  },
+  "diphones/CH_IH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.4
+  },
+  "diphones/CH_IY": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.8
+  },
+  "diphones/CH_OW": {
+   "expected_ms": 162.53968048095703,
+   "actual_ms": 163.3
+  },
+  "diphones/CH_OY": {
+   "expected_ms": 159.63719177246094,
+   "actual_ms": 158.5
+  },
+  "diphones/CH_UH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.6
+  },
+  "diphones/CH_UW": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 138.5
+  },
+  "diphones/CH_B": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.1
+  },
+  "diphones/CH_CH": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 156.7
+  },
+  "diphones/CH_D": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 123.9
+  },
+  "diphones/CH_DH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.0
+  },
+  "diphones/CH_F": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.2
+  },
+  "diphones/CH_G": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.7
+  },
+  "diphones/CH_HH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.6
+  },
+  "diphones/CH_JH": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 151.0
+  },
+  "diphones/CH_K": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.3
+  },
+  "diphones/CH_L": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 131.2
+  },
+  "diphones/CH_M": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.6
+  },
+  "diphones/CH_N": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 123.2
+  },
+  "diphones/CH_NG": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 131.1
+  },
+  "diphones/CH_P": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/CH_R": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 125.7
+  },
+  "diphones/CH_S": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.3
+  },
+  "diphones/CH_SH": {
+   "expected_ms": 162.53968048095703,
+   "actual_ms": 162.6
+  },
+  "diphones/CH_T": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.9
+  },
+  "diphones/CH_TH": {
+   "expected_ms": 140.7709732055664,
+   "actual_ms": 142.4
+  },
+  "diphones/CH_V": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.5
+  },
+  "diphones/CH_W": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 139.2
+  },
+  "diphones/CH_Y": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.2
+  },
+  "diphones/CH_Z": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 148.0
+  },
+  "diphones/CH_ZH": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 148.1
+  },
+  "diphones/D_SIL": {
+   "expected_ms": 93.53741455078125,
+   "actual_ms": 93.2
+  },
+  "diphones/D_AA": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.5
+  },
+  "diphones/D_AE": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 109.0
+  },
+  "diphones/D_AH": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 99.7
+  },
+  "diphones/D_AO": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.2
+  },
+  "diphones/D_AW": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.3
+  },
+  "diphones/D_AY": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 128.8
+  },
+  "diphones/D_EH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.7
+  },
+  "diphones/D_ER": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 118.5
+  },
+  "diphones/D_EY": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 126.4
+  },
+  "diphones/D_IH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.7
+  },
+  "diphones/D_IY": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.7
+  },
+  "diphones/D_OW": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 126.7
+  },
+  "diphones/D_OY": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 123.2
+  },
+  "diphones/D_UH": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.1
+  },
+  "diphones/D_UW": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 105.6
+  },
+  "diphones/D_B": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 91.7
+  },
+  "diphones/D_CH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 123.8
+  },
+  "diphones/D_D": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 85.6
+  },
+  "diphones/D_DH": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 84.7
+  },
+  "diphones/D_F": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.4
+  },
+  "diphones/D_G": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 98.0
+  },
+  "diphones/D_HH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.7
+  },
+  "diphones/D_JH": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 117.4
+  },
+  "diphones/D_K": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 99.8
+  },
+  "diphones/D_L": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 96.7
+  },
+  "diphones/D_M": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.4
+  },
+  "diphones/D_N": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 85.4
+  },
+  "diphones/D_NG": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 96.6
+  },
+  "diphones/D_P": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.9
+  },
+  "diphones/D_R": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.7
+  },
+  "diphones/D_S": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.9
+  },
+  "diphones/D_SH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.7
+  },
+  "diphones/D_T": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.7
+  },
+  "diphones/D_TH": {
+   "expected_ms": 105.9410400390625,
+   "actual_ms": 107.3
+  },
+  "diphones/D_V": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 95.3
+  },
+  "diphones/D_W": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 98.2
+  },
+  "diphones/D_Y": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 87.1
+  },
+  "diphones/D_Z": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 114.9
+  },
+  "diphones/D_ZH": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 112.0
+  },
+  "diphones/DH_SIL": {
+   "expected_ms": 93.53741455078125,
+   "actual_ms": 95.7
+  },
+  "diphones/DH_AA": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.6
+  },
+  "diphones/DH_AE": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.5
+  },
+  "diphones/DH_AH": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 99.3
+  },
+  "diphones/DH_AO": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.9
+  },
+  "diphones/DH_AW": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.9
+  },
+  "diphones/DH_AY": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.6
+  },
+  "diphones/DH_EH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.1
+  },
+  "diphones/DH_ER": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.6
+  },
+  "diphones/DH_EY": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 125.8
+  },
+  "diphones/DH_IH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 97.4
+  },
+  "diphones/DH_IY": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.2
+  },
+  "diphones/DH_OW": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.8
+  },
+  "diphones/DH_OY": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 125.6
+  },
+  "diphones/DH_UH": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.4
+  },
+  "diphones/DH_UW": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 103.6
+  },
+  "diphones/DH_B": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.6
+  },
+  "diphones/DH_CH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 122.5
+  },
+  "diphones/DH_D": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 87.5
+  },
+  "diphones/DH_DH": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 89.5
+  },
+  "diphones/DH_F": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.3
+  },
+  "diphones/DH_G": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 97.1
+  },
+  "diphones/DH_HH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.9
+  },
+  "diphones/DH_JH": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 116.2
+  },
+  "diphones/DH_K": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 101.9
+  },
+  "diphones/DH_L": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 96.6
+  },
+  "diphones/DH_M": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.0
+  },
+  "diphones/DH_N": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 86.8
+  },
+  "diphones/DH_NG": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 95.9
+  },
+  "diphones/DH_P": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.1
+  },
+  "diphones/DH_R": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.6
+  },
+  "diphones/DH_S": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.2
+  },
+  "diphones/DH_SH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.0
+  },
+  "diphones/DH_T": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.8
+  },
+  "diphones/DH_TH": {
+   "expected_ms": 105.9410400390625,
+   "actual_ms": 106.0
+  },
+  "diphones/DH_V": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 94.8
+  },
+  "diphones/DH_W": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 102.3
+  },
+  "diphones/DH_Y": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 88.1
+  },
+  "diphones/DH_Z": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 114.7
+  },
+  "diphones/DH_ZH": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 115.8
+  },
+  "diphones/F_SIL": {
+   "expected_ms": 113.85487365722656,
+   "actual_ms": 114.3
+  },
+  "diphones/F_AA": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.5
+  },
+  "diphones/F_AE": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.2
+  },
+  "diphones/F_AH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.7
+  },
+  "diphones/F_AO": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.1
+  },
+  "diphones/F_AW": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.5
+  },
+  "diphones/F_AY": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.8
+  },
+  "diphones/F_EH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 118.5
+  },
+  "diphones/F_ER": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.8
+  },
+  "diphones/F_EY": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.6
+  },
+  "diphones/F_IH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.5
+  },
+  "diphones/F_IY": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 129.0
+  },
+  "diphones/F_OW": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 147.7
+  },
+  "diphones/F_OY": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.7
+  },
+  "diphones/F_UH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.4
+  },
+  "diphones/F_UW": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.7
+  },
+  "diphones/F_B": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.2
+  },
+  "diphones/F_CH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.1
+  },
+  "diphones/F_D": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.4
+  },
+  "diphones/F_DH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.5
+  },
+  "diphones/F_F": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.7
+  },
+  "diphones/F_G": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.7
+  },
+  "diphones/F_HH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.9
+  },
+  "diphones/F_JH": {
+   "expected_ms": 136.41722869873047,
+   "actual_ms": 136.3
+  },
+  "diphones/F_K": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.3
+  },
+  "diphones/F_L": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 114.8
+  },
+  "diphones/F_M": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.0
+  },
+  "diphones/F_N": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.3
+  },
+  "diphones/F_NG": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.0
+  },
+  "diphones/F_P": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.0
+  },
+  "diphones/F_R": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.6
+  },
+  "diphones/F_S": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.8
+  },
+  "diphones/F_SH": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 147.9
+  },
+  "diphones/F_T": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.1
+  },
+  "diphones/F_TH": {
+   "expected_ms": 126.25849914550781,
+   "actual_ms": 126.2
+  },
+  "diphones/F_V": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.6
+  },
+  "diphones/F_W": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.7
+  },
+  "diphones/F_Y": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.4
+  },
+  "diphones/F_Z": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.6
+  },
+  "diphones/F_ZH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.4
+  },
+  "diphones/G_SIL": {
+   "expected_ms": 102.24489974975586,
+   "actual_ms": 102.3
+  },
+  "diphones/G_AA": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.1
+  },
+  "diphones/G_AE": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.8
+  },
+  "diphones/G_AH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.4
+  },
+  "diphones/G_AO": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.0
+  },
+  "diphones/G_AW": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.7
+  },
+  "diphones/G_AY": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 139.8
+  },
+  "diphones/G_EH": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 107.7
+  },
+  "diphones/G_ER": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.4
+  },
+  "diphones/G_EY": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 134.7
+  },
+  "diphones/G_IH": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 108.0
+  },
+  "diphones/G_IY": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.0
+  },
+  "diphones/G_OW": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 135.0
+  },
+  "diphones/G_OY": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 134.7
+  },
+  "diphones/G_UH": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 100.4
+  },
+  "diphones/G_UW": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.3
+  },
+  "diphones/G_B": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 97.1
+  },
+  "diphones/G_CH": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.6
+  },
+  "diphones/G_D": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 97.3
+  },
+  "diphones/G_DH": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 97.6
+  },
+  "diphones/G_F": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.0
+  },
+  "diphones/G_G": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 103.2
+  },
+  "diphones/G_HH": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.4
+  },
+  "diphones/G_JH": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.9
+  },
+  "diphones/G_K": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.0
+  },
+  "diphones/G_L": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 106.6
+  },
+  "diphones/G_M": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 108.1
+  },
+  "diphones/G_N": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 97.1
+  },
+  "diphones/G_NG": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 104.4
+  },
+  "diphones/G_P": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 107.4
+  },
+  "diphones/G_R": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 102.0
+  },
+  "diphones/G_S": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.9
+  },
+  "diphones/G_SH": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.4
+  },
+  "diphones/G_T": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 100.8
+  },
+  "diphones/G_TH": {
+   "expected_ms": 114.64852523803711,
+   "actual_ms": 113.5
+  },
+  "diphones/G_V": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 103.3
+  },
+  "diphones/G_W": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.3
+  },
+  "diphones/G_Y": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 95.5
+  },
+  "diphones/G_Z": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 121.9
+  },
+  "diphones/G_ZH": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 122.3
+  },
+  "diphones/HH_SIL": {
+   "expected_ms": 113.85487365722656,
+   "actual_ms": 113.1
+  },
+  "diphones/HH_AA": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.4
+  },
+  "diphones/HH_AE": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.1
+  },
+  "diphones/HH_AH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.2
+  },
+  "diphones/HH_AO": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.0
+  },
+  "diphones/HH_AW": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.7
+  },
+  "diphones/HH_AY": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 151.0
+  },
+  "diphones/HH_EH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.0
+  },
+  "diphones/HH_ER": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.4
+  },
+  "diphones/HH_EY": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 146.0
+  },
+  "diphones/HH_IH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.2
+  },
+  "diphones/HH_IY": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.9
+  },
+  "diphones/HH_OW": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.6
+  },
+  "diphones/HH_OY": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 144.6
+  },
+  "diphones/HH_UH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.8
+  },
+  "diphones/HH_UW": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 123.9
+  },
+  "diphones/HH_B": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 111.1
+  },
+  "diphones/HH_CH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.5
+  },
+  "diphones/HH_D": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.1
+  },
+  "diphones/HH_DH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.3
+  },
+  "diphones/HH_F": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.0
+  },
+  "diphones/HH_G": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 118.5
+  },
+  "diphones/HH_HH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.7
+  },
+  "diphones/HH_JH": {
+   "expected_ms": 136.41722869873047,
+   "actual_ms": 136.7
+  },
+  "diphones/HH_K": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.8
+  },
+  "diphones/HH_L": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.4
+  },
+  "diphones/HH_M": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.9
+  },
+  "diphones/HH_N": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 110.2
+  },
+  "diphones/HH_NG": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.7
+  },
+  "diphones/HH_P": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.8
+  },
+  "diphones/HH_R": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.9
+  },
+  "diphones/HH_S": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.8
+  },
+  "diphones/HH_SH": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.1
+  },
+  "diphones/HH_T": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.8
+  },
+  "diphones/HH_TH": {
+   "expected_ms": 126.25849914550781,
+   "actual_ms": 126.3
+  },
+  "diphones/HH_V": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.4
+  },
+  "diphones/HH_W": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.1
+  },
+  "diphones/HH_Y": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.5
+  },
+  "diphones/HH_Z": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 134.2
+  },
+  "diphones/HH_ZH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/JH_SIL": {
+   "expected_ms": 122.5623550415039,
+   "actual_ms": 122.6
+  },
+  "diphones/JH_AA": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.5
+  },
+  "diphones/JH_AE": {
+   "expected_ms": 136.41722869873047,
+   "actual_ms": 135.9
+  },
+  "diphones/JH_AH": {
+   "expected_ms": 130.61223983764648,
+   "actual_ms": 130.4
+  },
+  "diphones/JH_AO": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.2
+  },
+  "diphones/JH_AW": {
+   "expected_ms": 156.73468780517578,
+   "actual_ms": 156.1
+  },
+  "diphones/JH_AY": {
+   "expected_ms": 159.6371841430664,
+   "actual_ms": 160.5
+  },
+  "diphones/JH_EH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.7
+  },
+  "diphones/JH_ER": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.8
+  },
+  "diphones/JH_EY": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.1
+  },
+  "diphones/JH_IH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 126.1
+  },
+  "diphones/JH_IY": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.6
+  },
+  "diphones/JH_OW": {
+   "expected_ms": 156.73468780517578,
+   "actual_ms": 155.7
+  },
+  "diphones/JH_OY": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 155.0
+  },
+  "diphones/JH_UH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.3
+  },
+  "diphones/JH_UW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 132.2
+  },
+  "diphones/JH_B": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 124.2
+  },
+  "diphones/JH_CH": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 150.9
+  },
+  "diphones/JH_D": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 116.2
+  },
+  "diphones/JH_DH": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 114.9
+  },
+  "diphones/JH_F": {
+   "expected_ms": 136.41722869873047,
+   "actual_ms": 136.4
+  },
+  "diphones/JH_G": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 126.4
+  },
+  "diphones/JH_HH": {
+   "expected_ms": 136.41722869873047,
+   "actual_ms": 136.4
+  },
+  "diphones/JH_JH": {
+   "expected_ms": 145.1247100830078,
+   "actual_ms": 145.1
+  },
+  "diphones/JH_K": {
+   "expected_ms": 130.61223983764648,
+   "actual_ms": 130.7
+  },
+  "diphones/JH_L": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.8
+  },
+  "diphones/JH_M": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.9
+  },
+  "diphones/JH_N": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 117.3
+  },
+  "diphones/JH_NG": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.3
+  },
+  "diphones/JH_P": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.7
+  },
+  "diphones/JH_R": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.7
+  },
+  "diphones/JH_S": {
+   "expected_ms": 136.41722869873047,
+   "actual_ms": 136.5
+  },
+  "diphones/JH_SH": {
+   "expected_ms": 156.73468780517578,
+   "actual_ms": 156.7
+  },
+  "diphones/JH_T": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.9
+  },
+  "diphones/JH_TH": {
+   "expected_ms": 134.96598052978516,
+   "actual_ms": 135.0
+  },
+  "diphones/JH_V": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 124.4
+  },
+  "diphones/JH_W": {
+   "expected_ms": 130.61223983764648,
+   "actual_ms": 128.5
+  },
+  "diphones/JH_Y": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 114.9
+  },
+  "diphones/JH_Z": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.3
+  },
+  "diphones/JH_ZH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.1
+  },
+  "diphones/K_SIL": {
+   "expected_ms": 108.04988479614258,
+   "actual_ms": 108.0
+  },
+  "diphones/K_AA": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.6
+  },
+  "diphones/K_AE": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.8
+  },
+  "diphones/K_AH": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 115.6
+  },
+  "diphones/K_AO": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.0
+  },
+  "diphones/K_AW": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 142.6
+  },
+  "diphones/K_AY": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 146.3
+  },
+  "diphones/K_EH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.7
+  },
+  "diphones/K_ER": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 132.2
+  },
+  "diphones/K_EY": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 139.7
+  },
+  "diphones/K_IH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.9
+  },
+  "diphones/K_IY": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.0
+  },
+  "diphones/K_OW": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 142.1
+  },
+  "diphones/K_OY": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 139.4
+  },
+  "diphones/K_UH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.8
+  },
+  "diphones/K_UW": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 120.2
+  },
+  "diphones/K_B": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 109.6
+  },
+  "diphones/K_CH": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.3
+  },
+  "diphones/K_D": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 102.3
+  },
+  "diphones/K_DH": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 101.3
+  },
+  "diphones/K_F": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.2
+  },
+  "diphones/K_G": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.1
+  },
+  "diphones/K_HH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.8
+  },
+  "diphones/K_JH": {
+   "expected_ms": 130.61223983764648,
+   "actual_ms": 130.5
+  },
+  "diphones/K_K": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 116.2
+  },
+  "diphones/K_L": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.3
+  },
+  "diphones/K_M": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 114.6
+  },
+  "diphones/K_N": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 101.9
+  },
+  "diphones/K_NG": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.2
+  },
+  "diphones/K_P": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 114.3
+  },
+  "diphones/K_R": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.3
+  },
+  "diphones/K_S": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.8
+  },
+  "diphones/K_SH": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 142.2
+  },
+  "diphones/K_T": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.8
+  },
+  "diphones/K_TH": {
+   "expected_ms": 120.45351028442383,
+   "actual_ms": 121.4
+  },
+  "diphones/K_V": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.2
+  },
+  "diphones/K_W": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 115.6
+  },
+  "diphones/K_Y": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 102.7
+  },
+  "diphones/K_Z": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.7
+  },
+  "diphones/K_ZH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.6
+  },
+  "diphones/L_SIL": {
+   "expected_ms": 102.24489974975586,
+   "actual_ms": 100.7
+  },
+  "diphones/L_AA": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.8
+  },
+  "diphones/L_AE": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.2
+  },
+  "diphones/L_AH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 112.5
+  },
+  "diphones/L_AO": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.1
+  },
+  "diphones/L_AW": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.6
+  },
+  "diphones/L_AY": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 137.8
+  },
+  "diphones/L_EH": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 108.9
+  },
+  "diphones/L_ER": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 129.3
+  },
+  "diphones/L_EY": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 134.5
+  },
+  "diphones/L_IH": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 108.1
+  },
+  "diphones/L_IY": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.9
+  },
+  "diphones/L_OW": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.7
+  },
+  "diphones/L_OY": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 134.2
+  },
+  "diphones/L_UH": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 101.5
+  },
+  "diphones/L_UW": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 112.6
+  },
+  "diphones/L_B": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 101.6
+  },
+  "diphones/L_CH": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.8
+  },
+  "diphones/L_D": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 98.8
+  },
+  "diphones/L_DH": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 95.4
+  },
+  "diphones/L_F": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.4
+  },
+  "diphones/L_G": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 105.4
+  },
+  "diphones/L_HH": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 113.8
+  },
+  "diphones/L_JH": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.8
+  },
+  "diphones/L_K": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.5
+  },
+  "diphones/L_L": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 102.9
+  },
+  "diphones/L_M": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 109.5
+  },
+  "diphones/L_N": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 96.2
+  },
+  "diphones/L_NG": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 105.3
+  },
+  "diphones/L_P": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 105.9
+  },
+  "diphones/L_R": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 100.7
+  },
+  "diphones/L_S": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.3
+  },
+  "diphones/L_SH": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.9
+  },
+  "diphones/L_T": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 103.1
+  },
+  "diphones/L_TH": {
+   "expected_ms": 114.64852523803711,
+   "actual_ms": 114.6
+  },
+  "diphones/L_V": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 101.9
+  },
+  "diphones/L_W": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.2
+  },
+  "diphones/L_Y": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 96.7
+  },
+  "diphones/L_Z": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 120.9
+  },
+  "diphones/L_ZH": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 122.8
+  },
+  "diphones/M_SIL": {
+   "expected_ms": 105.14739227294922,
+   "actual_ms": 102.5
+  },
+  "diphones/M_AA": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 120.1
+  },
+  "diphones/M_AE": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.4
+  },
+  "diphones/M_AH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.8
+  },
+  "diphones/M_AO": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 119.2
+  },
+  "diphones/M_AW": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.3
+  },
+  "diphones/M_AY": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 143.9
+  },
+  "diphones/M_EH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.5
+  },
+  "diphones/M_ER": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 133.1
+  },
+  "diphones/M_EY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.5
+  },
+  "diphones/M_IH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.1
+  },
+  "diphones/M_IY": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.1
+  },
+  "diphones/M_OW": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 141.7
+  },
+  "diphones/M_OY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.4
+  },
+  "diphones/M_UH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 106.3
+  },
+  "diphones/M_UW": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.5
+  },
+  "diphones/M_B": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.1
+  },
+  "diphones/M_CH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 131.4
+  },
+  "diphones/M_D": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.0
+  },
+  "diphones/M_DH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 101.6
+  },
+  "diphones/M_F": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 117.9
+  },
+  "diphones/M_G": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 108.1
+  },
+  "diphones/M_HH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.4
+  },
+  "diphones/M_JH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 129.3
+  },
+  "diphones/M_K": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 116.0
+  },
+  "diphones/M_L": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 111.0
+  },
+  "diphones/M_M": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 113.2
+  },
+  "diphones/M_N": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.4
+  },
+  "diphones/M_NG": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 109.7
+  },
+  "diphones/M_P": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 105.4
+  },
+  "diphones/M_R": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 107.2
+  },
+  "diphones/M_S": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.8
+  },
+  "diphones/M_SH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 142.1
+  },
+  "diphones/M_T": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.9
+  },
+  "diphones/M_TH": {
+   "expected_ms": 117.55101776123047,
+   "actual_ms": 119.0
+  },
+  "diphones/M_V": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 105.3
+  },
+  "diphones/M_W": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.8
+  },
+  "diphones/M_Y": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 101.2
+  },
+  "diphones/M_Z": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.7
+  },
+  "diphones/M_ZH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 127.4
+  },
+  "diphones/N_SIL": {
+   "expected_ms": 93.53741455078125,
+   "actual_ms": 93.4
+  },
+  "diphones/N_AA": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.2
+  },
+  "diphones/N_AE": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.6
+  },
+  "diphones/N_AH": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 101.0
+  },
+  "diphones/N_AO": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.2
+  },
+  "diphones/N_AW": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 129.0
+  },
+  "diphones/N_AY": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.4
+  },
+  "diphones/N_EH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.5
+  },
+  "diphones/N_ER": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.1
+  },
+  "diphones/N_EY": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 123.8
+  },
+  "diphones/N_IH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 97.5
+  },
+  "diphones/N_IY": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.8
+  },
+  "diphones/N_OW": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.9
+  },
+  "diphones/N_OY": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 123.3
+  },
+  "diphones/N_UH": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.8
+  },
+  "diphones/N_UW": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 105.0
+  },
+  "diphones/N_B": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 95.3
+  },
+  "diphones/N_CH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 122.3
+  },
+  "diphones/N_D": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 89.1
+  },
+  "diphones/N_DH": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 84.7
+  },
+  "diphones/N_F": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 110.1
+  },
+  "diphones/N_G": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 96.1
+  },
+  "diphones/N_HH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.7
+  },
+  "diphones/N_JH": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 118.4
+  },
+  "diphones/N_K": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 99.9
+  },
+  "diphones/N_L": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 98.3
+  },
+  "diphones/N_M": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.3
+  },
+  "diphones/N_N": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 90.0
+  },
+  "diphones/N_NG": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 98.3
+  },
+  "diphones/N_P": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 94.1
+  },
+  "diphones/N_R": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 94.9
+  },
+  "diphones/N_S": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.5
+  },
+  "diphones/N_SH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 130.1
+  },
+  "diphones/N_T": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 94.5
+  },
+  "diphones/N_TH": {
+   "expected_ms": 105.9410400390625,
+   "actual_ms": 108.3
+  },
+  "diphones/N_V": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 94.8
+  },
+  "diphones/N_W": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 102.0
+  },
+  "diphones/N_Y": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 85.2
+  },
+  "diphones/N_Z": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.2
+  },
+  "diphones/N_ZH": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 115.4
+  },
+  "diphones/NG_SIL": {
+   "expected_ms": 102.24489974975586,
+   "actual_ms": 101.5
+  },
+  "diphones/NG_AA": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.9
+  },
+  "diphones/NG_AE": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.3
+  },
+  "diphones/NG_AH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.3
+  },
+  "diphones/NG_AO": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.8
+  },
+  "diphones/NG_AW": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 134.6
+  },
+  "diphones/NG_AY": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 138.7
+  },
+  "diphones/NG_EH": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 106.8
+  },
+  "diphones/NG_ER": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 125.0
+  },
+  "diphones/NG_EY": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 136.2
+  },
+  "diphones/NG_IH": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 105.6
+  },
+  "diphones/NG_IY": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.3
+  },
+  "diphones/NG_OW": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 135.1
+  },
+  "diphones/NG_OY": {
+   "expected_ms": 133.51474380493164,
+   "actual_ms": 132.6
+  },
+  "diphones/NG_UH": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 104.3
+  },
+  "diphones/NG_UW": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 115.2
+  },
+  "diphones/NG_B": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 101.3
+  },
+  "diphones/NG_CH": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 132.6
+  },
+  "diphones/NG_D": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 94.4
+  },
+  "diphones/NG_DH": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 96.3
+  },
+  "diphones/NG_F": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 114.3
+  },
+  "diphones/NG_G": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 103.7
+  },
+  "diphones/NG_HH": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.6
+  },
+  "diphones/NG_JH": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.5
+  },
+  "diphones/NG_K": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 107.8
+  },
+  "diphones/NG_L": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 105.6
+  },
+  "diphones/NG_M": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 103.1
+  },
+  "diphones/NG_N": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 95.9
+  },
+  "diphones/NG_NG": {
+   "expected_ms": 104.48979949951172,
+   "actual_ms": 104.0
+  },
+  "diphones/NG_P": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 105.4
+  },
+  "diphones/NG_R": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 101.0
+  },
+  "diphones/NG_S": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.8
+  },
+  "diphones/NG_SH": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 138.4
+  },
+  "diphones/NG_T": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 99.0
+  },
+  "diphones/NG_TH": {
+   "expected_ms": 114.64852523803711,
+   "actual_ms": 115.4
+  },
+  "diphones/NG_V": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 105.0
+  },
+  "diphones/NG_W": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 111.2
+  },
+  "diphones/NG_Y": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 98.1
+  },
+  "diphones/NG_Z": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 123.0
+  },
+  "diphones/NG_ZH": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 123.4
+  },
+  "diphones/P_SIL": {
+   "expected_ms": 105.14739227294922,
+   "actual_ms": 105.7
+  },
+  "diphones/P_AA": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 120.2
+  },
+  "diphones/P_AE": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 118.9
+  },
+  "diphones/P_AH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.5
+  },
+  "diphones/P_AO": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 123.2
+  },
+  "diphones/P_AW": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 138.7
+  },
+  "diphones/P_AY": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 143.6
+  },
+  "diphones/P_EH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.1
+  },
+  "diphones/P_ER": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.8
+  },
+  "diphones/P_EY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.3
+  },
+  "diphones/P_IH": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.3
+  },
+  "diphones/P_IY": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 123.1
+  },
+  "diphones/P_OW": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 138.6
+  },
+  "diphones/P_OY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 138.7
+  },
+  "diphones/P_UH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 103.8
+  },
+  "diphones/P_UW": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.9
+  },
+  "diphones/P_B": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.5
+  },
+  "diphones/P_CH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 134.0
+  },
+  "diphones/P_D": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.0
+  },
+  "diphones/P_DH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.1
+  },
+  "diphones/P_F": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.0
+  },
+  "diphones/P_G": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 107.8
+  },
+  "diphones/P_HH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.0
+  },
+  "diphones/P_JH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.6
+  },
+  "diphones/P_K": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.0
+  },
+  "diphones/P_L": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 106.9
+  },
+  "diphones/P_M": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 108.6
+  },
+  "diphones/P_N": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.5
+  },
+  "diphones/P_NG": {
+   "expected_ms": 107.39229202270508,
+   "actual_ms": 108.1
+  },
+  "diphones/P_P": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.7
+  },
+  "diphones/P_R": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 105.0
+  },
+  "diphones/P_S": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.0
+  },
+  "diphones/P_SH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.3
+  },
+  "diphones/P_T": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.6
+  },
+  "diphones/P_TH": {
+   "expected_ms": 117.55101776123047,
+   "actual_ms": 117.7
+  },
+  "diphones/P_V": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 102.4
+  },
+  "diphones/P_W": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 114.3
+  },
+  "diphones/P_Y": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.0
+  },
+  "diphones/P_Z": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.7
+  },
+  "diphones/P_ZH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.9
+  },
+  "diphones/R_SIL": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 97.6
+  },
+  "diphones/R_AA": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.2
+  },
+  "diphones/R_AE": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.5
+  },
+  "diphones/R_AH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.3
+  },
+  "diphones/R_AO": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.7
+  },
+  "diphones/R_AW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 131.9
+  },
+  "diphones/R_AY": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.8
+  },
+  "diphones/R_EH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 102.2
+  },
+  "diphones/R_ER": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.7
+  },
+  "diphones/R_EY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 131.7
+  },
+  "diphones/R_IH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.9
+  },
+  "diphones/R_IY": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.5
+  },
+  "diphones/R_OW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.5
+  },
+  "diphones/R_OY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.3
+  },
+  "diphones/R_UH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 97.9
+  },
+  "diphones/R_UW": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 112.0
+  },
+  "diphones/R_B": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.3
+  },
+  "diphones/R_CH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 128.8
+  },
+  "diphones/R_D": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.5
+  },
+  "diphones/R_DH": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 90.3
+  },
+  "diphones/R_F": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 111.0
+  },
+  "diphones/R_G": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 102.7
+  },
+  "diphones/R_HH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.4
+  },
+  "diphones/R_JH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.7
+  },
+  "diphones/R_K": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.5
+  },
+  "diphones/R_L": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 102.8
+  },
+  "diphones/R_M": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.3
+  },
+  "diphones/R_N": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 94.9
+  },
+  "diphones/R_NG": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 103.6
+  },
+  "diphones/R_P": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 103.9
+  },
+  "diphones/R_R": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.2
+  },
+  "diphones/R_S": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 115.2
+  },
+  "diphones/R_SH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.7
+  },
+  "diphones/R_T": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.8
+  },
+  "diphones/R_TH": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 111.9
+  },
+  "diphones/R_V": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.6
+  },
+  "diphones/R_W": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.0
+  },
+  "diphones/R_Y": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.8
+  },
+  "diphones/R_Z": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 121.0
+  },
+  "diphones/R_ZH": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 117.1
+  },
+  "diphones/S_SIL": {
+   "expected_ms": 113.85487365722656,
+   "actual_ms": 114.4
+  },
+  "diphones/S_AA": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 131.0
+  },
+  "diphones/S_AE": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.7
+  },
+  "diphones/S_AH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.2
+  },
+  "diphones/S_AO": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.2
+  },
+  "diphones/S_AW": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.0
+  },
+  "diphones/S_AY": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 151.3
+  },
+  "diphones/S_EH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 118.9
+  },
+  "diphones/S_ER": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.9
+  },
+  "diphones/S_EY": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.6
+  },
+  "diphones/S_IH": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.3
+  },
+  "diphones/S_IY": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 130.2
+  },
+  "diphones/S_OW": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 147.9
+  },
+  "diphones/S_OY": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.3
+  },
+  "diphones/S_UH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.7
+  },
+  "diphones/S_UW": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.8
+  },
+  "diphones/S_B": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.4
+  },
+  "diphones/S_CH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.0
+  },
+  "diphones/S_D": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.8
+  },
+  "diphones/S_DH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.4
+  },
+  "diphones/S_F": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.8
+  },
+  "diphones/S_G": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.0
+  },
+  "diphones/S_HH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.7
+  },
+  "diphones/S_JH": {
+   "expected_ms": 136.41722869873047,
+   "actual_ms": 136.4
+  },
+  "diphones/S_K": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.7
+  },
+  "diphones/S_L": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.0
+  },
+  "diphones/S_M": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.8
+  },
+  "diphones/S_N": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.5
+  },
+  "diphones/S_NG": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 116.3
+  },
+  "diphones/S_P": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 119.6
+  },
+  "diphones/S_R": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.2
+  },
+  "diphones/S_S": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.6
+  },
+  "diphones/S_SH": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.0
+  },
+  "diphones/S_T": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.2
+  },
+  "diphones/S_TH": {
+   "expected_ms": 126.25849914550781,
+   "actual_ms": 126.2
+  },
+  "diphones/S_V": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 112.2
+  },
+  "diphones/S_W": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 123.0
+  },
+  "diphones/S_Y": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.0
+  },
+  "diphones/S_Z": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/S_ZH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/SH_SIL": {
+   "expected_ms": 134.17233276367188,
+   "actual_ms": 134.2
+  },
+  "diphones/SH_AA": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.8
+  },
+  "diphones/SH_AE": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.3
+  },
+  "diphones/SH_AH": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 142.8
+  },
+  "diphones/SH_AO": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 149.1
+  },
+  "diphones/SH_AW": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 167.0
+  },
+  "diphones/SH_AY": {
+   "expected_ms": 171.24716186523438,
+   "actual_ms": 170.7
+  },
+  "diphones/SH_EH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.4
+  },
+  "diphones/SH_ER": {
+   "expected_ms": 159.6371841430664,
+   "actual_ms": 159.7
+  },
+  "diphones/SH_EY": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 165.4
+  },
+  "diphones/SH_IH": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.4
+  },
+  "diphones/SH_IY": {
+   "expected_ms": 150.92970275878906,
+   "actual_ms": 152.0
+  },
+  "diphones/SH_OW": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 167.7
+  },
+  "diphones/SH_OY": {
+   "expected_ms": 165.44217681884766,
+   "actual_ms": 164.9
+  },
+  "diphones/SH_UH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.3
+  },
+  "diphones/SH_UW": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 145.1
+  },
+  "diphones/SH_B": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.0
+  },
+  "diphones/SH_CH": {
+   "expected_ms": 162.53968048095703,
+   "actual_ms": 162.5
+  },
+  "diphones/SH_D": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.7
+  },
+  "diphones/SH_DH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.5
+  },
+  "diphones/SH_F": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.1
+  },
+  "diphones/SH_G": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 137.7
+  },
+  "diphones/SH_HH": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 147.9
+  },
+  "diphones/SH_JH": {
+   "expected_ms": 156.73468780517578,
+   "actual_ms": 156.8
+  },
+  "diphones/SH_K": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 142.1
+  },
+  "diphones/SH_L": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.3
+  },
+  "diphones/SH_M": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 140.1
+  },
+  "diphones/SH_N": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 126.6
+  },
+  "diphones/SH_NG": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 137.6
+  },
+  "diphones/SH_P": {
+   "expected_ms": 139.3197250366211,
+   "actual_ms": 139.4
+  },
+  "diphones/SH_R": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.5
+  },
+  "diphones/SH_S": {
+   "expected_ms": 148.02720642089844,
+   "actual_ms": 148.1
+  },
+  "diphones/SH_SH": {
+   "expected_ms": 168.34466552734375,
+   "actual_ms": 168.3
+  },
+  "diphones/SH_T": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 133.7
+  },
+  "diphones/SH_TH": {
+   "expected_ms": 146.57595825195312,
+   "actual_ms": 146.1
+  },
+  "diphones/SH_V": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 135.8
+  },
+  "diphones/SH_W": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 145.0
+  },
+  "diphones/SH_Y": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 127.9
+  },
+  "diphones/SH_Z": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.8
+  },
+  "diphones/SH_ZH": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.6
+  },
+  "diphones/T_SIL": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 99.0
+  },
+  "diphones/T_AA": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.3
+  },
+  "diphones/T_AE": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.7
+  },
+  "diphones/T_AH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 105.8
+  },
+  "diphones/T_AO": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.4
+  },
+  "diphones/T_AW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 131.5
+  },
+  "diphones/T_AY": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 136.6
+  },
+  "diphones/T_EH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 103.3
+  },
+  "diphones/T_ER": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 126.8
+  },
+  "diphones/T_EY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 131.7
+  },
+  "diphones/T_IH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 102.5
+  },
+  "diphones/T_IY": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 113.7
+  },
+  "diphones/T_OW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 132.5
+  },
+  "diphones/T_OY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.2
+  },
+  "diphones/T_UH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.3
+  },
+  "diphones/T_UW": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.3
+  },
+  "diphones/T_B": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.2
+  },
+  "diphones/T_CH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.7
+  },
+  "diphones/T_D": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 91.9
+  },
+  "diphones/T_DH": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.9
+  },
+  "diphones/T_F": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.3
+  },
+  "diphones/T_G": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 101.4
+  },
+  "diphones/T_HH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.1
+  },
+  "diphones/T_JH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 123.2
+  },
+  "diphones/T_K": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.5
+  },
+  "diphones/T_L": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 100.7
+  },
+  "diphones/T_M": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 101.7
+  },
+  "diphones/T_N": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 97.1
+  },
+  "diphones/T_NG": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 102.3
+  },
+  "diphones/T_P": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.5
+  },
+  "diphones/T_R": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 99.7
+  },
+  "diphones/T_S": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.3
+  },
+  "diphones/T_SH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 133.4
+  },
+  "diphones/T_T": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.7
+  },
+  "diphones/T_TH": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 111.9
+  },
+  "diphones/T_V": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.5
+  },
+  "diphones/T_W": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.0
+  },
+  "diphones/T_Y": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 90.8
+  },
+  "diphones/T_Z": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 120.2
+  },
+  "diphones/T_ZH": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 117.9
+  },
+  "diphones/TH_SIL": {
+   "expected_ms": 112.40362548828125,
+   "actual_ms": 112.3
+  },
+  "diphones/TH_AA": {
+   "expected_ms": 129.16099548339844,
+   "actual_ms": 129.0
+  },
+  "diphones/TH_AE": {
+   "expected_ms": 126.25849914550781,
+   "actual_ms": 126.3
+  },
+  "diphones/TH_AH": {
+   "expected_ms": 120.45351028442383,
+   "actual_ms": 120.0
+  },
+  "diphones/TH_AO": {
+   "expected_ms": 129.16099548339844,
+   "actual_ms": 129.5
+  },
+  "diphones/TH_AW": {
+   "expected_ms": 146.57595825195312,
+   "actual_ms": 143.3
+  },
+  "diphones/TH_AY": {
+   "expected_ms": 149.47845458984375,
+   "actual_ms": 148.4
+  },
+  "diphones/TH_EH": {
+   "expected_ms": 117.55101776123047,
+   "actual_ms": 117.4
+  },
+  "diphones/TH_ER": {
+   "expected_ms": 137.86847686767578,
+   "actual_ms": 138.2
+  },
+  "diphones/TH_EY": {
+   "expected_ms": 143.67346954345703,
+   "actual_ms": 145.3
+  },
+  "diphones/TH_IH": {
+   "expected_ms": 117.55101776123047,
+   "actual_ms": 117.5
+  },
+  "diphones/TH_IY": {
+   "expected_ms": 129.16099548339844,
+   "actual_ms": 128.5
+  },
+  "diphones/TH_OW": {
+   "expected_ms": 146.57595825195312,
+   "actual_ms": 145.7
+  },
+  "diphones/TH_OY": {
+   "expected_ms": 143.67346954345703,
+   "actual_ms": 143.5
+  },
+  "diphones/TH_UH": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 111.4
+  },
+  "diphones/TH_UW": {
+   "expected_ms": 123.35600662231445,
+   "actual_ms": 124.2
+  },
+  "diphones/TH_B": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 111.8
+  },
+  "diphones/TH_CH": {
+   "expected_ms": 140.7709732055664,
+   "actual_ms": 140.9
+  },
+  "diphones/TH_D": {
+   "expected_ms": 105.9410400390625,
+   "actual_ms": 106.0
+  },
+  "diphones/TH_DH": {
+   "expected_ms": 105.9410400390625,
+   "actual_ms": 106.7
+  },
+  "diphones/TH_F": {
+   "expected_ms": 126.25849914550781,
+   "actual_ms": 126.2
+  },
+  "diphones/TH_G": {
+   "expected_ms": 114.64852523803711,
+   "actual_ms": 114.5
+  },
+  "diphones/TH_HH": {
+   "expected_ms": 126.25849914550781,
+   "actual_ms": 126.2
+  },
+  "diphones/TH_JH": {
+   "expected_ms": 134.96598052978516,
+   "actual_ms": 134.4
+  },
+  "diphones/TH_K": {
+   "expected_ms": 120.45351028442383,
+   "actual_ms": 120.0
+  },
+  "diphones/TH_L": {
+   "expected_ms": 114.64852523803711,
+   "actual_ms": 113.7
+  },
+  "diphones/TH_M": {
+   "expected_ms": 117.55101776123047,
+   "actual_ms": 117.6
+  },
+  "diphones/TH_N": {
+   "expected_ms": 105.9410400390625,
+   "actual_ms": 105.1
+  },
+  "diphones/TH_NG": {
+   "expected_ms": 114.64852523803711,
+   "actual_ms": 113.9
+  },
+  "diphones/TH_P": {
+   "expected_ms": 117.55101776123047,
+   "actual_ms": 117.6
+  },
+  "diphones/TH_R": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 112.7
+  },
+  "diphones/TH_S": {
+   "expected_ms": 126.25849914550781,
+   "actual_ms": 126.3
+  },
+  "diphones/TH_SH": {
+   "expected_ms": 146.57595825195312,
+   "actual_ms": 146.6
+  },
+  "diphones/TH_T": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 111.7
+  },
+  "diphones/TH_TH": {
+   "expected_ms": 124.8072509765625,
+   "actual_ms": 124.7
+  },
+  "diphones/TH_V": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 111.7
+  },
+  "diphones/TH_W": {
+   "expected_ms": 120.45351028442383,
+   "actual_ms": 122.2
+  },
+  "diphones/TH_Y": {
+   "expected_ms": 105.9410400390625,
+   "actual_ms": 106.8
+  },
+  "diphones/TH_Z": {
+   "expected_ms": 132.06349182128906,
+   "actual_ms": 132.4
+  },
+  "diphones/TH_ZH": {
+   "expected_ms": 132.06349182128906,
+   "actual_ms": 132.1
+  },
+  "diphones/V_SIL": {
+   "expected_ms": 99.34240341186523,
+   "actual_ms": 99.0
+  },
+  "diphones/V_AA": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 115.0
+  },
+  "diphones/V_AE": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.4
+  },
+  "diphones/V_AH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.8
+  },
+  "diphones/V_AO": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 114.1
+  },
+  "diphones/V_AW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 133.8
+  },
+  "diphones/V_AY": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 137.0
+  },
+  "diphones/V_EH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 102.5
+  },
+  "diphones/V_ER": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 127.6
+  },
+  "diphones/V_EY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.3
+  },
+  "diphones/V_IH": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 103.3
+  },
+  "diphones/V_IY": {
+   "expected_ms": 116.09977340698242,
+   "actual_ms": 117.5
+  },
+  "diphones/V_OW": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.7
+  },
+  "diphones/V_OY": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 131.6
+  },
+  "diphones/V_UH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.0
+  },
+  "diphones/V_UW": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.7
+  },
+  "diphones/V_B": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.5
+  },
+  "diphones/V_CH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.7
+  },
+  "diphones/V_D": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.0
+  },
+  "diphones/V_DH": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.6
+  },
+  "diphones/V_F": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.0
+  },
+  "diphones/V_G": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 101.1
+  },
+  "diphones/V_HH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.4
+  },
+  "diphones/V_JH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.7
+  },
+  "diphones/V_K": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.6
+  },
+  "diphones/V_L": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 100.5
+  },
+  "diphones/V_M": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.9
+  },
+  "diphones/V_N": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 91.2
+  },
+  "diphones/V_NG": {
+   "expected_ms": 101.5873031616211,
+   "actual_ms": 99.6
+  },
+  "diphones/V_P": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 104.6
+  },
+  "diphones/V_R": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.2
+  },
+  "diphones/V_S": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 113.2
+  },
+  "diphones/V_SH": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 134.4
+  },
+  "diphones/V_T": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.7
+  },
+  "diphones/V_TH": {
+   "expected_ms": 111.74602890014648,
+   "actual_ms": 110.2
+  },
+  "diphones/V_V": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 101.8
+  },
+  "diphones/V_W": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 107.8
+  },
+  "diphones/V_Y": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 90.0
+  },
+  "diphones/V_Z": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.2
+  },
+  "diphones/V_ZH": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.2
+  },
+  "diphones/W_SIL": {
+   "expected_ms": 108.04988479614258,
+   "actual_ms": 106.6
+  },
+  "diphones/W_AA": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 126.6
+  },
+  "diphones/W_AE": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 120.1
+  },
+  "diphones/W_AH": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 116.2
+  },
+  "diphones/W_AO": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 124.6
+  },
+  "diphones/W_AW": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 141.3
+  },
+  "diphones/W_AY": {
+   "expected_ms": 145.12471389770508,
+   "actual_ms": 146.0
+  },
+  "diphones/W_EH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 115.5
+  },
+  "diphones/W_ER": {
+   "expected_ms": 133.5147361755371,
+   "actual_ms": 132.0
+  },
+  "diphones/W_EY": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 140.7
+  },
+  "diphones/W_IH": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 114.0
+  },
+  "diphones/W_IY": {
+   "expected_ms": 124.80725479125977,
+   "actual_ms": 125.1
+  },
+  "diphones/W_OW": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 140.3
+  },
+  "diphones/W_OY": {
+   "expected_ms": 139.31972885131836,
+   "actual_ms": 139.3
+  },
+  "diphones/W_UH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.8
+  },
+  "diphones/W_UW": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 121.7
+  },
+  "diphones/W_B": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.1
+  },
+  "diphones/W_CH": {
+   "expected_ms": 136.41723251342773,
+   "actual_ms": 135.7
+  },
+  "diphones/W_D": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 101.1
+  },
+  "diphones/W_DH": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 102.9
+  },
+  "diphones/W_F": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 122.1
+  },
+  "diphones/W_G": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.1
+  },
+  "diphones/W_HH": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 119.6
+  },
+  "diphones/W_JH": {
+   "expected_ms": 130.61223983764648,
+   "actual_ms": 133.1
+  },
+  "diphones/W_K": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 117.6
+  },
+  "diphones/W_L": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.5
+  },
+  "diphones/W_M": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 114.9
+  },
+  "diphones/W_N": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 103.5
+  },
+  "diphones/W_NG": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 112.2
+  },
+  "diphones/W_P": {
+   "expected_ms": 113.1972770690918,
+   "actual_ms": 114.2
+  },
+  "diphones/W_R": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 105.6
+  },
+  "diphones/W_S": {
+   "expected_ms": 121.90475845336914,
+   "actual_ms": 121.8
+  },
+  "diphones/W_SH": {
+   "expected_ms": 142.22221755981445,
+   "actual_ms": 144.5
+  },
+  "diphones/W_T": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.6
+  },
+  "diphones/W_TH": {
+   "expected_ms": 120.45351028442383,
+   "actual_ms": 120.0
+  },
+  "diphones/W_V": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 109.6
+  },
+  "diphones/W_W": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 116.2
+  },
+  "diphones/W_Y": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 102.9
+  },
+  "diphones/W_Z": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.7
+  },
+  "diphones/W_ZH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.1
+  },
+  "diphones/Y_SIL": {
+   "expected_ms": 93.53741455078125,
+   "actual_ms": 92.5
+  },
+  "diphones/Y_AA": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 109.6
+  },
+  "diphones/Y_AE": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 108.8
+  },
+  "diphones/Y_AH": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 102.2
+  },
+  "diphones/Y_AO": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.4
+  },
+  "diphones/Y_AW": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 126.9
+  },
+  "diphones/Y_AY": {
+   "expected_ms": 130.61224365234375,
+   "actual_ms": 132.3
+  },
+  "diphones/Y_EH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.9
+  },
+  "diphones/Y_ER": {
+   "expected_ms": 119.00226593017578,
+   "actual_ms": 117.8
+  },
+  "diphones/Y_EY": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.8
+  },
+  "diphones/Y_IH": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 98.6
+  },
+  "diphones/Y_IY": {
+   "expected_ms": 110.29478454589844,
+   "actual_ms": 110.5
+  },
+  "diphones/Y_OW": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 128.9
+  },
+  "diphones/Y_OY": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 126.0
+  },
+  "diphones/Y_UH": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.8
+  },
+  "diphones/Y_UW": {
+   "expected_ms": 104.48979568481445,
+   "actual_ms": 105.6
+  },
+  "diphones/Y_B": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 95.1
+  },
+  "diphones/Y_CH": {
+   "expected_ms": 121.9047622680664,
+   "actual_ms": 121.1
+  },
+  "diphones/Y_D": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 86.4
+  },
+  "diphones/Y_DH": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 88.0
+  },
+  "diphones/Y_F": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 109.6
+  },
+  "diphones/Y_G": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 94.7
+  },
+  "diphones/Y_HH": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 106.8
+  },
+  "diphones/Y_JH": {
+   "expected_ms": 116.09976959228516,
+   "actual_ms": 117.6
+  },
+  "diphones/Y_K": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 102.1
+  },
+  "diphones/Y_L": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 95.7
+  },
+  "diphones/Y_M": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 101.5
+  },
+  "diphones/Y_N": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 89.3
+  },
+  "diphones/Y_NG": {
+   "expected_ms": 95.78231430053711,
+   "actual_ms": 97.5
+  },
+  "diphones/Y_P": {
+   "expected_ms": 98.68480682373047,
+   "actual_ms": 100.0
+  },
+  "diphones/Y_R": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.6
+  },
+  "diphones/Y_S": {
+   "expected_ms": 107.39228820800781,
+   "actual_ms": 105.0
+  },
+  "diphones/Y_SH": {
+   "expected_ms": 127.70974731445312,
+   "actual_ms": 130.0
+  },
+  "diphones/Y_T": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 93.1
+  },
+  "diphones/Y_TH": {
+   "expected_ms": 105.9410400390625,
+   "actual_ms": 106.7
+  },
+  "diphones/Y_V": {
+   "expected_ms": 92.87981796264648,
+   "actual_ms": 92.8
+  },
+  "diphones/Y_W": {
+   "expected_ms": 101.58729934692383,
+   "actual_ms": 103.6
+  },
+  "diphones/Y_Y": {
+   "expected_ms": 87.0748291015625,
+   "actual_ms": 88.9
+  },
+  "diphones/Y_Z": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 111.5
+  },
+  "diphones/Y_ZH": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 114.7
+  },
+  "diphones/Z_SIL": {
+   "expected_ms": 119.65986633300781,
+   "actual_ms": 119.6
+  },
+  "diphones/Z_AA": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 136.9
+  },
+  "diphones/Z_AE": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 134.8
+  },
+  "diphones/Z_AH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.8
+  },
+  "diphones/Z_AO": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 136.9
+  },
+  "diphones/Z_AW": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.9
+  },
+  "diphones/Z_AY": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 155.5
+  },
+  "diphones/Z_EH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.6
+  },
+  "diphones/Z_ER": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.6
+  },
+  "diphones/Z_EY": {
+   "expected_ms": 150.9297103881836,
+   "actual_ms": 151.3
+  },
+  "diphones/Z_IH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 126.4
+  },
+  "diphones/Z_IY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 136.9
+  },
+  "diphones/Z_OW": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 154.4
+  },
+  "diphones/Z_OY": {
+   "expected_ms": 150.9297103881836,
+   "actual_ms": 150.8
+  },
+  "diphones/Z_UH": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.8
+  },
+  "diphones/Z_UW": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.8
+  },
+  "diphones/Z_B": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 117.6
+  },
+  "diphones/Z_CH": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 147.9
+  },
+  "diphones/Z_D": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.1
+  },
+  "diphones/Z_DH": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.4
+  },
+  "diphones/Z_F": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/Z_G": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 123.1
+  },
+  "diphones/Z_HH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.6
+  },
+  "diphones/Z_JH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.3
+  },
+  "diphones/Z_K": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.8
+  },
+  "diphones/Z_L": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 122.1
+  },
+  "diphones/Z_M": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.4
+  },
+  "diphones/Z_N": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.0
+  },
+  "diphones/Z_NG": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 122.8
+  },
+  "diphones/Z_P": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 125.9
+  },
+  "diphones/Z_R": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 116.1
+  },
+  "diphones/Z_S": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/Z_SH": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.7
+  },
+  "diphones/Z_T": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.0
+  },
+  "diphones/Z_TH": {
+   "expected_ms": 132.06349182128906,
+   "actual_ms": 132.0
+  },
+  "diphones/Z_V": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.0
+  },
+  "diphones/Z_W": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.2
+  },
+  "diphones/Z_Y": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.9
+  },
+  "diphones/Z_Z": {
+   "expected_ms": 139.31973266601562,
+   "actual_ms": 139.3
+  },
+  "diphones/Z_ZH": {
+   "expected_ms": 139.31973266601562,
+   "actual_ms": 139.3
+  },
+  "diphones/ZH_SIL": {
+   "expected_ms": 119.65986633300781,
+   "actual_ms": 119.6
+  },
+  "diphones/ZH_AA": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 136.1
+  },
+  "diphones/ZH_AE": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 132.8
+  },
+  "diphones/ZH_AH": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 126.9
+  },
+  "diphones/ZH_AO": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 136.4
+  },
+  "diphones/ZH_AW": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 154.4
+  },
+  "diphones/ZH_AY": {
+   "expected_ms": 156.7346954345703,
+   "actual_ms": 159.5
+  },
+  "diphones/ZH_EH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.2
+  },
+  "diphones/ZH_ER": {
+   "expected_ms": 145.12471771240234,
+   "actual_ms": 145.0
+  },
+  "diphones/ZH_EY": {
+   "expected_ms": 150.9297103881836,
+   "actual_ms": 151.2
+  },
+  "diphones/ZH_IH": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.0
+  },
+  "diphones/ZH_IY": {
+   "expected_ms": 136.417236328125,
+   "actual_ms": 137.5
+  },
+  "diphones/ZH_OW": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.1
+  },
+  "diphones/ZH_OY": {
+   "expected_ms": 150.9297103881836,
+   "actual_ms": 150.9
+  },
+  "diphones/ZH_UH": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.9
+  },
+  "diphones/ZH_UW": {
+   "expected_ms": 130.61224746704102,
+   "actual_ms": 130.2
+  },
+  "diphones/ZH_B": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 117.3
+  },
+  "diphones/ZH_CH": {
+   "expected_ms": 148.02721405029297,
+   "actual_ms": 147.9
+  },
+  "diphones/ZH_D": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.2
+  },
+  "diphones/ZH_DH": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.3
+  },
+  "diphones/ZH_F": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/ZH_G": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 122.0
+  },
+  "diphones/ZH_HH": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.0
+  },
+  "diphones/ZH_JH": {
+   "expected_ms": 142.22222137451172,
+   "actual_ms": 142.2
+  },
+  "diphones/ZH_K": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 128.0
+  },
+  "diphones/ZH_L": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 121.7
+  },
+  "diphones/ZH_M": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 125.2
+  },
+  "diphones/ZH_N": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.2
+  },
+  "diphones/ZH_NG": {
+   "expected_ms": 121.90476608276367,
+   "actual_ms": 124.3
+  },
+  "diphones/ZH_P": {
+   "expected_ms": 124.80725860595703,
+   "actual_ms": 124.9
+  },
+  "diphones/ZH_R": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 119.0
+  },
+  "diphones/ZH_S": {
+   "expected_ms": 133.51473999023438,
+   "actual_ms": 133.5
+  },
+  "diphones/ZH_SH": {
+   "expected_ms": 153.8321990966797,
+   "actual_ms": 153.8
+  },
+  "diphones/ZH_T": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.8
+  },
+  "diphones/ZH_TH": {
+   "expected_ms": 132.06349182128906,
+   "actual_ms": 132.4
+  },
+  "diphones/ZH_V": {
+   "expected_ms": 119.00226974487305,
+   "actual_ms": 118.3
+  },
+  "diphones/ZH_W": {
+   "expected_ms": 127.70975112915039,
+   "actual_ms": 127.1
+  },
+  "diphones/ZH_Y": {
+   "expected_ms": 113.19728088378906,
+   "actual_ms": 113.5
+  },
+  "diphones/ZH_Z": {
+   "expected_ms": 139.31973266601562,
+   "actual_ms": 139.5
+  },
+  "diphones/ZH_ZH": {
+   "expected_ms": 139.31973266601562,
+   "actual_ms": 140.0
+  }
+ }
+}
