@@ -35,6 +35,59 @@ done
 # embedded expected values from the last such run.
 ```
 
+## Audio Source (current, 2026-10)
+
+The `original/`/`adpcm/` units shipped today are **not** MBROLA output. They
+come from `setup/audio/from-tinytts/unit_model.py` (TinyTTS's own license-
+clean neural vocoder, decoding averaged per-diphone latent trajectories
+collected from many real synthesized words) or, for a handful of
+problem units, `extract_units.py`'s single-take variant. The
+`generate_relevant_diphones.sh`/MBROLA instructions further down this file
+describe the older generation path; the pre-MBROLA-replacement WAVs are
+kept as `original.espeak-backup-<timestamp>/`/`adpcm.espeak-backup-<timestamp>/`
+for reference, not deleted, since MBROLA's diphone voice databases carry a
+non-commercial-use restriction this project is trying to stay clear of (see
+project memory `project_mbrola_licensing_concern`).
+
+Two post-processing passes run on top of the raw `unit_model.py` output:
+
+1. **Pitch normalization** (`setup/audio/from-tinytts/normalize_pitch.py`) —
+   each unit's averaged latent trajectory inherits whatever pitch was
+   prevalent in its own small sample of source occurrences, with no shared
+   target across the inventory (measured: vowel units ranged 126-188Hz
+   median F0, a ~49% spread). `PhonemeVocoder`/`DiphoneVocoder` play these
+   back verbatim with no runtime pitch correction (unlike `PSOLAVocoder`),
+   so inconsistent native pitch is audible once units are concatenated.
+   This script pitch-shifts every voiced unit to a common 120Hz target
+   (matching `PSOLAVocoder::defaultPitchHz_`) via `librosa.pyin` +
+   `librosa.effects.pitch_shift`, cutting the spread to ~3.5%.
+
+2. **Vowel `X_SIL` content fix** (manual, 2026-10-13) — `unit_model.py`'s
+   averaging-across-occurrences process produces `X_SIL` units (word-final
+   vowel-to-silence transitions) whose real vowel content dies out well
+   before the clip's allotted duration, leaving the back half as near
+   dead air. Measured across all 15 vowel `X_SIL` units: real content
+   ended at 35-67% of the clip's total length (worst: `S_SIL`/`IH_SIL` at
+   35-38%); this is a structural/temporal defect, not a gain or pitch
+   problem, and a periodicity-based single-take regeneration attempt did
+   not fix it (it improved the aggregate autocorrelation score without
+   addressing the early decay). Confirmed audible in practice: `./tinyttstools
+   --vocoder diphone "how?"` produced something closer to "ha" than "how"
+   because `AW_SIL`'s content collapsed partway through.
+
+   Fix: rebuild each vowel `X_SIL` unit from the **second half of the
+   standalone phoneme recording** (`setup/audio/phonemes-from-espeak/original/<V>.wav`,
+   itself already pitch-normalized) plus a 50ms silence tail, matching the
+   diphone convention ("second half of phone 1" -- see Overview above) but
+   sourcing that half from the phoneme's own sustained recording instead of
+   the diphone-specific averaged extraction. Applied to all 15 vowels
+   (AA, AE, AH, AO, AW, AY, EH, ER, EY, IH, IY, OW, OY, UH, UW); consonant
+   `X_SIL` units were left untouched since an early cutoff there is
+   plausibly correct phonetics (stop/fricative bursts decaying fast at a
+   word boundary) rather than a defect. After rebuilding the WAVs, re-run
+   `generate_wav_dictionary.py` to pick up the fix in the embedded C++
+   dictionary.
+
 ## Quick Start
 
 ### Using Pre-generated Diphones
