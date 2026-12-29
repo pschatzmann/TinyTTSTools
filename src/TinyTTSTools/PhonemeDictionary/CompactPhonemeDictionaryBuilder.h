@@ -32,6 +32,22 @@ struct PhonemeWordSource {
 
 namespace tts_compact_dict_detail {
 
+/// Reports "source table is not sorted" from within a constexpr context.
+/// Platforms with exceptions enabled get a real `throw` (so a build that
+/// somehow evaluates this at runtime still fails loudly); on
+/// exception-free embedded targets (e.g. RP2040/RP2350, `-fno-exceptions`)
+/// this instead calls `__builtin_trap()`, which is not a valid constant
+/// expression, so it turns an unsorted table into a compile error during
+/// the `constexpr` evaluation without requiring exception support.
+[[noreturn]] inline void cxReportUnsorted() {
+#if defined(__cpp_exceptions) || defined(__EXCEPTIONS)
+  throw "CompactPhonemeDictionaryData: source table is not sorted "
+        "(words must be strictly ascending for binary search)";
+#else
+  __builtin_trap();
+#endif
+}
+
 constexpr size_t cxStrLen(const char* s) {
   size_t n = 0;
   while (s[n] != '\0') ++n;
@@ -176,8 +192,7 @@ struct CompactPhonemeDictionaryData {
     phonemeOffsets[0] = 0;
     for (size_t i = 0; i < N; ++i) {
       if (i > 0 && !cxWordLess(table[i - 1].word, table[i].word)) {
-        throw "CompactPhonemeDictionaryData: source table is not sorted "
-              "(words must be strictly ascending for binary search)";
+        tts_compact_dict_detail::cxReportUnsorted();
       }
       size_t wlen = cxStrLen(table[i].word);
       for (size_t j = 0; j < wlen; ++j) wordsBlob[wPos + j] = table[i].word[j];
