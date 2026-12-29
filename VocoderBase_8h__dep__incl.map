@@ -1,11 +1,11 @@
 <map id="src/TinyTTSTools/Vocoder/VocoderBase.h" name="src/TinyTTSTools/Vocoder/VocoderBase.h">
-<area shape="rect" id="node1" title="Base class for audio synthesis/vocoder implementations." alt="" coords="279,5,466,45"/>
-<area shape="rect" id="node2" href="$TinyTTSTools_8h.html" title="Main Text&#45;to&#45;Speech engine class for TinyTTSTools." alt="" coords="254,269,397,295"/>
-<area shape="rect" id="node3" href="$ProsodyModelBase_8h.html" title="Base class for phoneme&#45;sequence prosody prediction models." alt="" coords="36,93,223,133"/>
-<area shape="rect" id="node5" href="$ConcatenatedAudioVocoder_8h.html" title="Base class for concatenative speech synthesis with advanced audio processing." alt="" coords="264,93,480,133"/>
-<area shape="rect" id="node8" href="$FormantVocoder_8h.html" title="Formant&#45;based speech synthesizer for TinyTTSTools." alt="" coords="719,181,906,221"/>
-<area shape="rect" id="node9" href="$PSOLAVocoder_8h.html" title="TD&#45;PSOLA&#45;based speech synthesizer for TinyTTSTools." alt="" coords="555,93,742,133"/>
-<area shape="rect" id="node4" href="$ProsodyNeuralModel_8h.html" title="Neural (bidirectional GRU) per&#45;phoneme prosody predictor for TinyTTSTools." alt="" coords="36,181,223,221"/>
-<area shape="rect" id="node6" href="$DiphoneVocoder_8h.html" title="Diphone&#45;based speech synthesizer for TinyTTSTools." alt="" coords="298,181,484,221"/>
-<area shape="rect" id="node7" href="$PhonemeVocoder_8h.html" title="Phoneme&#45;based speech synthesizer for TinyTTSTools." alt="" coords="508,181,695,221"/>
+<area shape="rect" id="node1" title="Base class for audio synthesis/vocoder implementations." alt="" coords="279,5,464,50"/>
+<area shape="rect" id="node2" href="$TinyTTSTools_8h.html" title="Main Text&#45;to&#45;Speech engine class for TinyTTSTools." alt="" coords="254,283,396,311"/>
+<area shape="rect" id="node3" href="$ProsodyModelBase_8h.html" title="Base class for phoneme&#45;sequence prosody prediction models." alt="" coords="36,98,222,143"/>
+<area shape="rect" id="node5" href="$ConcatenatedAudioVocoder_8h.html" title="Base class for concatenative speech synthesis with advanced audio processing." alt="" coords="264,98,479,143"/>
+<area shape="rect" id="node8" href="$FormantVocoder_8h.html" title="Formant&#45;based speech synthesizer for TinyTTSTools." alt="" coords="716,191,902,235"/>
+<area shape="rect" id="node9" href="$PSOLAVocoder_8h.html" title="TD&#45;PSOLA&#45;based speech synthesizer for TinyTTSTools." alt="" coords="555,98,740,143"/>
+<area shape="rect" id="node4" href="$ProsodyNeuralModel_8h.html" title="Neural (bidirectional GRU) per&#45;phoneme prosody predictor for TinyTTSTools." alt="" coords="36,191,222,235"/>
+<area shape="rect" id="node6" href="$DiphoneVocoder_8h.html" title="Diphone&#45;based speech synthesizer for TinyTTSTools." alt="" coords="298,191,483,235"/>
+<area shape="rect" id="node7" href="$PhonemeVocoder_8h.html" title="Phoneme&#45;based speech synthesizer for TinyTTSTools." alt="" coords="507,191,692,235"/>
 </map>

@@ -29,5 +29,6 @@ var searchData=
   ['customdictionarylookup_26',['customDictionaryLookup',['../classG2PDictionaryModel.html#aee8be60d4f9b91db8b58c6baa13c41c0',1,'G2PDictionaryModel']]],
   ['cxnormalizesymbol_27',['cxNormalizeSymbol',['../CompactPhonemeDictionaryBuilder_8h.html#a4c82a9576511759f5dcf4c5ad6e0dc2a',1,'tts_compact_dict_detail']]],
   ['cxpackphone_28',['cxPackPhone',['../CompactPhonemeDictionaryBuilder_8h.html#a46a2d2e3becfbf7cfabb82f0e7f9e82d',1,'tts_compact_dict_detail']]],
-  ['cxwordless_29',['cxWordLess',['../CompactPhonemeDictionaryBuilder_8h.html#ab394a5dc30d6148ddc2d5686a5e56ea2',1,'tts_compact_dict_detail']]]
+  ['cxreportunsorted_29',['cxReportUnsorted',['../CompactPhonemeDictionaryBuilder_8h.html#a88af72c998dfcd19c1e3c7f859b9054f',1,'tts_compact_dict_detail']]],
+  ['cxwordless_30',['cxWordLess',['../CompactPhonemeDictionaryBuilder_8h.html#ab394a5dc30d6148ddc2d5686a5e56ea2',1,'tts_compact_dict_detail']]]
 ];

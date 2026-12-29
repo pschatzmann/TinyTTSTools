@@ -1,4 +1,4 @@
 <map id="ProsodyModelBase" name="ProsodyModelBase">
-<area shape="rect" id="node1" title="Abstract base class for models that predict per&#45;phoneme synthesis prosody (duration/pitch contour/voi..." alt="" coords="11,5,157,31"/>
-<area shape="rect" id="node2" href="$classProsodyNeuralModel.html" title="Predicts per&#45;phoneme pitch contour for every phoneme, plus (for vowels only) duration and voicing,..." alt="" coords="5,79,163,104"/>
+<area shape="rect" id="node1" title="Abstract base class for models that predict per&#45;phoneme synthesis prosody (duration/pitch contour/voi..." alt="" coords="11,5,156,33"/>
+<area shape="rect" id="node2" href="$classProsodyNeuralModel.html" title="Predicts per&#45;phoneme pitch contour for every phoneme, plus (for vowels only) duration and voicing,..." alt="" coords="5,81,162,109"/>
 </map>

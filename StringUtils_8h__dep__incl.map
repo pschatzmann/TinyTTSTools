@@ -1,24 +1,24 @@
 <map id="src/TinyTTSTools/Basic/StringUtils.h" name="src/TinyTTSTools/Basic/StringUtils.h">
-<area shape="rect" id="node1" title="String utility functions for TinyTTSTools." alt="" coords="506,5,676,45"/>
-<area shape="rect" id="node2" href="$TinyTTSTools_8h.html" title="Main Text&#45;to&#45;Speech engine class for TinyTTSTools." alt="" coords="952,372,1094,397"/>
-<area shape="rect" id="node3" href="$Tokenizer_8h.html" title="Text preprocessing and tokenization for TinyTTSTools." alt="" coords="72,93,241,133"/>
-<area shape="rect" id="node4" href="$G2PDictionaryModel_8h.html" title="Dictionary&#45;based G2P model for TinyTTSTools." alt="" coords="110,181,280,221"/>
-<area shape="rect" id="node7" href="$G2PHybridModel_8h.html" title="Convert word to phonemes using multiple models in priority order." alt="" coords="304,181,464,221"/>
-<area shape="rect" id="node8" href="$G2PNeuralModel_8h.html" title="Neural (GRU) grapheme&#45;to&#45;phoneme fallback model for TinyTTSTools." alt="" coords="511,93,671,133"/>
-<area shape="rect" id="node10" href="$G2PRuleBasedModelBase_8h.html" title="Shared scaffolding for the per&#45;language rule&#45;based G2P models." alt="" coords="855,93,1060,133"/>
-<area shape="rect" id="node15" href="$ConcatenatedAudioVocoder_8h.html" title="Base class for concatenative speech synthesis with advanced audio processing." alt="" coords="1394,181,1610,221"/>
-<area shape="rect" id="node16" href="$DiphoneVocoder_8h.html" title="Diphone&#45;based speech synthesizer for TinyTTSTools." alt="" coords="1619,277,1806,317"/>
-<area shape="rect" id="node18" href="$VocoderBase_8h.html" title="Base class for audio synthesis/vocoder implementations." alt="" coords="1815,93,2002,133"/>
-<area shape="rect" id="node5" href="$G2PDictionaryAndRulesModel_8h.html" title="Combined dictionary and rules&#45;based G2P model for TinyTTSTools." alt="" coords="110,277,342,317"/>
-<area shape="rect" id="node6" href="$G2PDictionaryNeuralAndRulesModel_8h.html" title="Combined dictionary, neural and rules&#45;based G2P model for TinyTTSTools." alt="" coords="416,269,638,324"/>
-<area shape="rect" id="node9" href="$G2PNeuralModelSD_8h.html" title="Runtime&#45;loadable (SD card / LittleFS) neural G2P model." alt="" coords="539,181,704,221"/>
-<area shape="rect" id="node11" href="$G2PRuleBasedModelDE_8h.html" title="Rule&#45;based German G2P model for TinyTTSTools." alt="" coords="713,277,904,317"/>
-<area shape="rect" id="node12" href="$G2PRuleBasedModelEN_8h.html" title="Rule&#45;based G2P model for TinyTTSTools." alt="" coords="729,181,920,221"/>
-<area shape="rect" id="node13" href="$G2PRuleBasedModelES_8h.html" title="Rule&#45;based Spanish G2P model for TinyTTSTools." alt="" coords="928,277,1118,317"/>
-<area shape="rect" id="node14" href="$G2PRuleBasedModelFR_8h.html" title="Rule&#45;based French G2P model for TinyTTSTools." alt="" coords="1142,277,1333,317"/>
-<area shape="rect" id="node17" href="$PhonemeVocoder_8h.html" title="Phoneme&#45;based speech synthesizer for TinyTTSTools." alt="" coords="1408,277,1595,317"/>
-<area shape="rect" id="node19" href="$ProsodyModelBase_8h.html" title="Base class for phoneme&#45;sequence prosody prediction models." alt="" coords="1880,181,2067,221"/>
-<area shape="rect" id="node21" href="$FormantVocoder_8h.html" title="Formant&#45;based speech synthesizer for TinyTTSTools." alt="" coords="2091,181,2278,221"/>
-<area shape="rect" id="node22" href="$PSOLAVocoder_8h.html" title="TD&#45;PSOLA&#45;based speech synthesizer for TinyTTSTools." alt="" coords="2302,181,2488,221"/>
-<area shape="rect" id="node20" href="$ProsodyNeuralModel_8h.html" title="Neural (bidirectional GRU) per&#45;phoneme prosody predictor for TinyTTSTools." alt="" coords="1931,277,2118,317"/>
+<area shape="rect" id="node1" title="String utility functions for TinyTTSTools." alt="" coords="483,5,651,50"/>
+<area shape="rect" id="node2" href="$TinyTTSTools_8h.html" title="Main Text&#45;to&#45;Speech engine class for TinyTTSTools." alt="" coords="955,393,1096,421"/>
+<area shape="rect" id="node3" href="$Tokenizer_8h.html" title="Text preprocessing and tokenization for TinyTTSTools." alt="" coords="78,98,246,143"/>
+<area shape="rect" id="node4" href="$G2PDictionaryModel_8h.html" title="Dictionary&#45;based G2P model for TinyTTSTools." alt="" coords="115,191,286,235"/>
+<area shape="rect" id="node7" href="$G2PHybridModel_8h.html" title="Convert word to phonemes using multiple models in priority order." alt="" coords="310,191,469,235"/>
+<area shape="rect" id="node8" href="$G2PNeuralModel_8h.html" title="Neural (GRU) grapheme&#45;to&#45;phoneme fallback model for TinyTTSTools." alt="" coords="487,98,647,143"/>
+<area shape="rect" id="node10" href="$G2PRuleBasedModelBase_8h.html" title="Shared scaffolding for the per&#45;language rule&#45;based G2P models." alt="" coords="858,98,1063,143"/>
+<area shape="rect" id="node15" href="$ConcatenatedAudioVocoder_8h.html" title="Base class for concatenative speech synthesis with advanced audio processing." alt="" coords="1394,191,1609,235"/>
+<area shape="rect" id="node16" href="$DiphoneVocoder_8h.html" title="Diphone&#45;based speech synthesizer for TinyTTSTools." alt="" coords="1618,292,1804,336"/>
+<area shape="rect" id="node18" href="$VocoderBase_8h.html" title="Base class for audio synthesis/vocoder implementations." alt="" coords="1814,98,2000,143"/>
+<area shape="rect" id="node5" href="$G2PDictionaryAndRulesModel_8h.html" title="Combined dictionary and rules&#45;based G2P model for TinyTTSTools." alt="" coords="115,292,347,336"/>
+<area shape="rect" id="node6" href="$G2PDictionaryNeuralAndRulesModel_8h.html" title="Combined dictionary, neural and rules&#45;based G2P model for TinyTTSTools." alt="" coords="421,283,644,345"/>
+<area shape="rect" id="node9" href="$G2PNeuralModelSD_8h.html" title="Runtime&#45;loadable (SD card / LittleFS) neural G2P model." alt="" coords="545,191,709,235"/>
+<area shape="rect" id="node11" href="$G2PRuleBasedModelDE_8h.html" title="Rule&#45;based German G2P model for TinyTTSTools." alt="" coords="717,292,908,336"/>
+<area shape="rect" id="node12" href="$G2PRuleBasedModelEN_8h.html" title="Rule&#45;based G2P model for TinyTTSTools." alt="" coords="733,191,924,235"/>
+<area shape="rect" id="node13" href="$G2PRuleBasedModelES_8h.html" title="Rule&#45;based Spanish G2P model for TinyTTSTools." alt="" coords="932,292,1120,336"/>
+<area shape="rect" id="node14" href="$G2PRuleBasedModelFR_8h.html" title="Rule&#45;based French G2P model for TinyTTSTools." alt="" coords="1144,292,1334,336"/>
+<area shape="rect" id="node17" href="$PhonemeVocoder_8h.html" title="Phoneme&#45;based speech synthesizer for TinyTTSTools." alt="" coords="1409,292,1594,336"/>
+<area shape="rect" id="node19" href="$ProsodyModelBase_8h.html" title="Base class for phoneme&#45;sequence prosody prediction models." alt="" coords="1880,191,2065,235"/>
+<area shape="rect" id="node21" href="$FormantVocoder_8h.html" title="Formant&#45;based speech synthesizer for TinyTTSTools." alt="" coords="2089,191,2274,235"/>
+<area shape="rect" id="node22" href="$PSOLAVocoder_8h.html" title="TD&#45;PSOLA&#45;based speech synthesizer for TinyTTSTools." alt="" coords="2298,191,2484,235"/>
+<area shape="rect" id="node20" href="$ProsodyNeuralModel_8h.html" title="Neural (bidirectional GRU) per&#45;phoneme prosody predictor for TinyTTSTools." alt="" coords="1930,292,2116,336"/>
 </map>

@@ -1,8 +1,8 @@
 <map id="src/TinyTTSTools/Basic/Tokenizer.h" name="src/TinyTTSTools/Basic/Tokenizer.h">
-<area shape="rect" id="node1" title="Text preprocessing and tokenization for TinyTTSTools." alt="" coords="84,5,253,45"/>
-<area shape="rect" id="node2" title=" " alt="" coords="5,167,71,192"/>
-<area shape="rect" id="node3" title=" " alt="" coords="95,167,154,192"/>
-<area shape="rect" id="node4" title=" " alt="" coords="288,167,351,192"/>
-<area shape="rect" id="node5" href="$StringUtils_8h.html" title="String utility functions for TinyTTSTools." alt="" coords="163,93,265,119"/>
-<area shape="rect" id="node6" title=" " alt="" coords="178,167,263,192"/>
+<area shape="rect" id="node1" title="Text preprocessing and tokenization for TinyTTSTools." alt="" coords="83,5,251,50"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,174,70,201"/>
+<area shape="rect" id="node3" title=" " alt="" coords="94,174,152,201"/>
+<area shape="rect" id="node4" title=" " alt="" coords="285,174,347,201"/>
+<area shape="rect" id="node5" href="$StringUtils_8h.html" title="String utility functions for TinyTTSTools." alt="" coords="160,98,262,126"/>
+<area shape="rect" id="node6" title=" " alt="" coords="177,174,261,201"/>
 </map>

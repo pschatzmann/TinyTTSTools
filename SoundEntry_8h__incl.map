@@ -1,6 +1,6 @@
 <map id="src/TinyTTSTools/SoundDictionary/SoundEntry.h" name="src/TinyTTSTools/SoundDictionary/SoundEntry.h">
-<area shape="rect" id="node1" title="Sound entry structure for audio dictionary storage." alt="" coords="5,5,247,45"/>
-<area shape="rect" id="node2" title=" " alt="" coords="46,167,113,192"/>
-<area shape="rect" id="node3" href="$AudioFormatDecoder_8h.html" title="Pluggable sample&#45;format decoders used by SoundEntry." alt="" coords="102,93,273,119"/>
-<area shape="rect" id="node4" title=" " alt="" coords="152,167,223,192"/>
+<area shape="rect" id="node1" title="Sound entry structure for audio dictionary storage." alt="" coords="5,5,246,50"/>
+<area shape="rect" id="node2" title=" " alt="" coords="48,174,113,201"/>
+<area shape="rect" id="node3" href="$AudioFormatDecoder_8h.html" title="Pluggable sample&#45;format decoders used by SoundEntry." alt="" coords="102,98,272,126"/>
+<area shape="rect" id="node4" title=" " alt="" coords="152,174,222,201"/>
 </map>

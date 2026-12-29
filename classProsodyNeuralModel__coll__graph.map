@@ -1,5 +1,5 @@
 <map id="ProsodyNeuralModel" name="ProsodyNeuralModel">
-<area shape="rect" id="node1" title="Predicts per&#45;phoneme pitch contour for every phoneme, plus (for vowels only) duration and voicing,..." alt="" coords="88,152,245,177"/>
-<area shape="rect" id="node2" href="$classProsodyModelBase.html" title="Abstract base class for models that predict per&#45;phoneme synthesis prosody (duration/pitch contour/voi..." alt="" coords="5,13,152,38"/>
-<area shape="rect" id="node3" href="$structProsodyNeuralModel_1_1QuantizedWeight.html" title=" " alt="" coords="176,5,333,45"/>
+<area shape="rect" id="node1" title="Predicts per&#45;phoneme pitch contour for every phoneme, plus (for vowels only) duration and voicing,..." alt="" coords="86,166,243,194"/>
+<area shape="rect" id="node2" href="$classProsodyModelBase.html" title="Abstract base class for models that predict per&#45;phoneme synthesis prosody (duration/pitch contour/voi..." alt="" coords="5,14,151,42"/>
+<area shape="rect" id="node3" href="$structProsodyNeuralModel_1_1QuantizedWeight.html" title=" " alt="" coords="174,5,331,50"/>
 </map>
